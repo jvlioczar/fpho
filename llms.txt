@@ -1,6 +1,6 @@
 # Famous Photographers
 
-> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40533 names. A BiblioVerse project.
+> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40531 names. A BiblioVerse project.
 
 ## Quick answers
 
@@ -32,7 +32,7 @@
 - [Advertising](https://famousphotographers.biblioverse.org/genres/advertising.html): 593 names. Top: Richard Avedon, Oliviero Toscani, David LaChapelle, Elliott Erwitt, Mary Ellen Mark, Erwin Olaf, Lothar Wolleh, František Provazník, Jean-Baptiste Mondino, Herbert Matter.
 - [Nude and boudoir](https://famousphotographers.biblioverse.org/genres/nude.html): 1248 names. Top: Man Ray, Alfred Stieglitz, Helmut Newton, Nan Goldin, Robert Mapplethorpe, Edward Weston, Chuck Close, André Kertész, Brassaï, Spencer Tunick.
 - [War](https://famousphotographers.biblioverse.org/genres/war.html): 308 names. Top: Robert Capa, Kevin Carter, Lee Miller, Gerda Taro, Margaret Bourke-White, Cecil Beaton, Mathew Benjamin Brady, Steve McCurry, Roger Fenton, Joe Rosenthal.
-- [Wedding](https://famousphotographers.biblioverse.org/genres/wedding.html): 1088 names. Top: Denis Reggie, Monte Zucker, Dejan Nikolić, Elisabetta Rosso, Eugenio Silva, Guilherme Santos, Hana Connor, Jana Williams, Jose Villa, Симеон Колев.
+- [Wedding](https://famousphotographers.biblioverse.org/genres/wedding.html): 1087 names. Top: Denis Reggie, Monte Zucker, Dejan Nikolić, Elisabetta Rosso, Eugenio Silva, Guilherme Santos, Hana Connor, Jana Williams, Jose Villa, Симеон Колев.
 - [Sports](https://famousphotographers.biblioverse.org/genres/sports.html): 336 names. Top: Eadweard Muybridge, Stanislav Tereba, Atiba Jefferson, Ernst Kohlrausch, Deanne Fitzmaurice, Eamonn McCabe, Neil Leifer, Walter Iooss, Tomasz Gudzowaty, Aaron Chang.
 - [Travel](https://famousphotographers.biblioverse.org/genres/travel.html): 463 names. Top: Sebastião Salgado, Isabella Bird, Margaret Bourke-White, Steve McCurry, Annemarie Schwarzenbach, Sofia Yablonska, Frank Hurley, Désiré Charnay, Ella Maillart, Alex Webb.
 - [Music and concerts](https://famousphotographers.biblioverse.org/genres/music.html): 471 names. Top: Anton Corbijn, William P. Gottlieb, Jerry Schatzberg, Peter Christopherson, Mick Rock, Stéphane Sednaoui, Nick Zinner, Gjon Mili, Jim Marshall, Art Kane.
@@ -111,7 +111,7 @@
 - [Germany](https://famousphotographers.biblioverse.org/countries/germany.html): 3432 names. Top: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [France](https://famousphotographers.biblioverse.org/countries/france.html): 2426 names. Top: Louis Daguerre, Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
 - [Brazil](https://famousphotographers.biblioverse.org/countries/brazil.html): 1884 names. Top: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
-- [United Kingdom](https://famousphotographers.biblioverse.org/countries/united-kingdom.html): 1717 names. Top: John Frederick William Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
+- [United Kingdom](https://famousphotographers.biblioverse.org/countries/united-kingdom.html): 1716 names. Top: John Frederick William Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
 - [Japan](https://famousphotographers.biblioverse.org/countries/japan.html): 1481 names. Top: Kōbō Abe, Nobuyoshi Araki, Hiroshi Sugimoto, Daidō Moriyama, Kenji Nagai.
 - [Spain](https://famousphotographers.biblioverse.org/countries/spain.html): 1289 names. Top: Carlos Saura, Juan de Borbón y Bragança, Mariano Fortuny, Francisco Boix, Cristina García Rodero.
 - [Netherlands](https://famousphotographers.biblioverse.org/countries/netherlands.html): 1092 names. Top: Gus Van Sant, Anton Corbijn, Alexine Tinne, Rineke Dijkstra, Fernando Pereira.
@@ -127,7 +127,7 @@
 - [Norway](https://famousphotographers.biblioverse.org/countries/norway.html): 530 names. Top: Marie Hoeg, Anders Beer Wilse, Elisabeth Meyer, Erik Hesselberg, Gustav Borgen.
 - [Australia](https://famousphotographers.biblioverse.org/countries/australia.html): 529 names. Top: Helmut Newton, Christopher Doyle, Frank Hurley, Hubert Wilkins, Austin Stevens.
 - [Hungary](https://famousphotographers.biblioverse.org/countries/hungary.html): 521 names. Top: Robert Capa, László Moholy-Nagy, Péter Nádas, Vilmos Zsigmond, André Kertész.
-- [India](https://famousphotographers.biblioverse.org/countries/india.html): 466 names. Top: Homai Vyarawalla, Danish Siddiqui, Raghu Rai, Goutam Ghose, Dayanita Singh.
+- [India](https://famousphotographers.biblioverse.org/countries/india.html): 465 names. Top: Homai Vyarawalla, Danish Siddiqui, Raghu Rai, Goutam Ghose, Dayanita Singh.
 - [Belgium](https://famousphotographers.biblioverse.org/countries/belgium.html): 436 names. Top: Agnès Varda, Martine Franck, Samer Abu Daqqa, Harry Gruyaert, Carl de Keyzer.
 - [Israel](https://famousphotographers.biblioverse.org/countries/israel.html): 403 names. Top: Ephraim Moses Lilien, Dareen Tatour, Bracha L. Ettinger, Adi Nes, David Rubinger.
 - [Denmark](https://famousphotographers.biblioverse.org/countries/denmark.html): 376 names. Top: Helena Christensen, Jacob Riis, Erling Mandelmann, Manuel Alberto Claro, Peter Elfelt.

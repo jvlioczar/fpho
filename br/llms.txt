@@ -1,6 +1,6 @@
 # Fotógrafos Famosos
 
-> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40533 nomes. Um projeto da BiblioVerse.
+> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40531 nomes. Um projeto da BiblioVerse.
 
 ## Respostas rápidas
 
@@ -32,7 +32,7 @@
 - [Publicidade](https://famousphotographers.biblioverse.org/br/generos/advertising.html): 593 nomes. Primeiros: Richard Avedon, Oliviero Toscani, David LaChapelle, Elliott Erwitt, Mary Ellen Mark, Erwin Olaf Springveld, Lothar Wolleh, František Provazník, Jean-Baptiste Mondino, Herbert Matter.
 - [Nu e boudoir](https://famousphotographers.biblioverse.org/br/generos/nude.html): 1248 nomes. Primeiros: Man Ray, Alfred Stieglitz, Helmut Newton, Nan Goldin, Robert Mapplethorpe, Edward Weston, Chuck Close, André Kertész, Brassaï, Spencer Tunick.
 - [Guerra](https://famousphotographers.biblioverse.org/br/generos/war.html): 308 nomes. Primeiros: Robert Capa, Kevin Carter, Lee Miller, Gerda Taro, Margaret Bourke-White, Cecil Beaton, Mathew Brady, Steve McCurry, Roger Fenton, Joe Rosenthal.
-- [Casamento](https://famousphotographers.biblioverse.org/br/generos/wedding.html): 1088 nomes. Primeiros: Denis Reggie, Monte Zucker, Dejan Nikolić, Elisabetta Rosso, Eugénio Silva, Guilherme Santos, Hana Connor, Jana Williams, Jose Villa, Симеон Колев.
+- [Casamento](https://famousphotographers.biblioverse.org/br/generos/wedding.html): 1087 nomes. Primeiros: Denis Reggie, Monte Zucker, Dejan Nikolić, Elisabetta Rosso, Eugénio Silva, Guilherme Santos, Hana Connor, Jana Williams, Jose Villa, Симеон Колев.
 - [Esportes](https://famousphotographers.biblioverse.org/br/generos/sports.html): 336 nomes. Primeiros: Eadweard Muybridge, Stanislav Tereba, Atiba Jefferson, Ernst Kohlrausch, Deanne Fitzmaurice, Eamonn McCabe, Neil Leifer, Walter Iooss Jr., Tomasz Gudzowaty, Aaron Chang.
 - [Viagem](https://famousphotographers.biblioverse.org/br/generos/travel.html): 463 nomes. Primeiros: Sebastião Salgado, Isabella Bird, Margaret Bourke-White, Steve McCurry, Annemarie Schwarzenbach, Sophia Jablonska, Frank Hurley, Claude-Joseph-Désiré Charnay, Ella Maillart, Alex Webb.
 - [Música e shows](https://famousphotographers.biblioverse.org/br/generos/music.html): 471 nomes. Primeiros: Anton Corbijn, William P. Gottlieb, Jerry Schatzberg, Peter Christopherson, Mick Rock, Stéphane Sednaoui, Nick Zinner, Gjon Mili, Jim Marshall, Art Kane.
@@ -111,7 +111,7 @@
 - [Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html): 3432 nomes. Primeiros: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [França](https://famousphotographers.biblioverse.org/br/paises/franca.html): 2426 nomes. Primeiros: Louis Daguerre, Félix Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
 - [Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html): 1884 nomes. Primeiros: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
-- [Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html): 1717 nomes. Primeiros: John Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
+- [Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html): 1716 nomes. Primeiros: John Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
 - [Japão](https://famousphotographers.biblioverse.org/br/paises/japao.html): 1481 nomes. Primeiros: Kobo Abe, Araki Nobuyoshi, Hiroshi Sugimoto, Moriyama Daido, Kenji Nagai.
 - [Espanha](https://famousphotographers.biblioverse.org/br/paises/espanha.html): 1289 nomes. Primeiros: Carlos Saura, João, Conde de Montizón, Mariano Fortuny y Madrazo, Francisco Boix, Cristina Garcia Rodero.
 - [Países Baixos](https://famousphotographers.biblioverse.org/br/paises/paises-baixos.html): 1092 nomes. Primeiros: Gus Van Sant, Anton Corbijn, Alexine Tinne, Rineke Dijkstra, Fernando Pereira.
@@ -127,7 +127,7 @@
 - [Noruega](https://famousphotographers.biblioverse.org/br/paises/noruega.html): 530 nomes. Primeiros: Marie Hoeg, Anders Beer Wilse, Elisabeth Meyer, Erik Hesselberg, Gustav Borgen.
 - [Austrália](https://famousphotographers.biblioverse.org/br/paises/australia.html): 529 nomes. Primeiros: Helmut Newton, Christopher Doyle, Frank Hurley, Hubert Wilkins, Austin Stevens.
 - [Hungria](https://famousphotographers.biblioverse.org/br/paises/hungria.html): 521 nomes. Primeiros: Robert Capa, László Moholy-Nagy, Péter Nádas, Vilmos Zsigmond, André Kertész.
-- [Índia](https://famousphotographers.biblioverse.org/br/paises/india.html): 466 nomes. Primeiros: Homai Vyarawalla, Danish Siddiqui, Raghu Rai, Goutam Ghose, Dayanita Singh.
+- [Índia](https://famousphotographers.biblioverse.org/br/paises/india.html): 465 nomes. Primeiros: Homai Vyarawalla, Danish Siddiqui, Raghu Rai, Goutam Ghose, Dayanita Singh.
 - [Bélgica](https://famousphotographers.biblioverse.org/br/paises/belgica.html): 436 nomes. Primeiros: Agnès Varda, Martine Franck, Samer Abu Daqqa, Harry Gruyaert, Carl de Keyzer.
 - [Israel](https://famousphotographers.biblioverse.org/br/paises/israel.html): 403 nomes. Primeiros: Ephraim Lilien, Dareen Tatour, Bracha Lichtenberg Ettinger, Adi Nes, David Rubinger.
 - [Dinamarca](https://famousphotographers.biblioverse.org/br/paises/dinamarca.html): 376 nomes. Primeiros: Helena Christensen, Jacob Riis, Erling Mandelmann, Manuel Alberto Claro, Peter Lars Elfelt.
