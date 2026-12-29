@@ -1,18 +1,18 @@
 # Famous Photographers
 
-> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40531 names. A BiblioVerse project.
+> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40530 names. A BiblioVerse project.
 
 ## Quick answers
 
-- Who are the most famous photographers? By the number of Wikipedia languages with an article, counted on 28 December 2026, and leaving out those with an asterisk, the first are Louis Daguerre, John Frederick William Herschel, Abbas Kiarostami.
+- Who are the most famous photographers? By the number of Wikipedia languages with an article, counted on 28 December 2026, and leaving out those with an asterisk, the first are Louis Daguerre, Nadar, Man Ray.
 - How is the ranking made? The order follows the number of Wikipedia languages with an article about the person. It measures fame, not quality. On platform lists, the follower count given by the source comes first.
 - What does the asterisk mean? The person is not known primarily for photography.
 - Which genres have their own ranking? Portrait, Photojournalism, Documentary, Landscape, Fashion, Street, Wildlife and nature, Fine art and conceptual, Architecture, Advertising, Nude and boudoir, War, Wedding, Sports, Travel, Music and concerts, Underwater, Aerial and drone, Macro, Astrophotography, Black and white, Film photography.
 
 ## Overall and special lists
 
-- [Overall](https://famousphotographers.biblioverse.org/photographers.html): 30455 names. Top: Stanley Kubrick, Leni Riefenstahl, Eva Braun, Louis Daguerre, John Frederick William Herschel, Abbas Kiarostami, Nadar, George Eastman, Man Ray, Ansel Adams.
-- [Women photographers](https://famousphotographers.biblioverse.org/lists/women.html): 6402 names. Top: Leni Riefenstahl, Eva Braun, Agnès Varda, Dorothea Lange, Annie Leibovitz, Lee Miller, Anna Atkins, Cindy Sherman, Julia Margaret Cameron, Vivian Maier.
+- [Overall](https://famousphotographers.biblioverse.org/photographers.html): 30454 names. Top: Stanley Kubrick, Leni Riefenstahl, Louis Daguerre, John Frederick William Herschel, Abbas Kiarostami, Nadar, George Eastman, Man Ray, Ansel Adams, Agnès Varda.
+- [Women photographers](https://famousphotographers.biblioverse.org/lists/women.html): 6401 names. Top: Leni Riefenstahl, Agnès Varda, Dorothea Lange, Annie Leibovitz, Lee Miller, Anna Atkins, Cindy Sherman, Julia Margaret Cameron, Vivian Maier, Linda McCartney.
 - [Pre-1880 photographers](https://famousphotographers.biblioverse.org/lists/19th-century.html): 4368 names. Top: Louis Daguerre, John Frederick William Herschel, Nadar, George Eastman, Constantin Brâncuși, Sergei Prokudin-Gorskii, Edward Emerson Barnard, Max Wolf, Eadweard Muybridge, Alfred Stieglitz.
 - [Award-winning photographers](https://famousphotographers.biblioverse.org/lists/award-winners.html): 810 names. Top: Ansel Adams, Henri Cartier-Bresson, David Hockney, Ai Weiwei, Robert Capa, Kevin Carter, Annie Leibovitz, Robert Doisneau, Anselm Kiefer, Sebastião Salgado.
 - [Black photographers](https://famousphotographers.biblioverse.org/lists/black.html): 535 names. Top: Gordon Parks, Zanele Muholi, Taiye Selasi, Malick Sidibé, Andres Serrano, Teju Cole, Yinka Shonibare, Peter Magubane, Aisha Augie-Kuta, Lorna Simpson.
@@ -108,7 +108,7 @@
 ## Countries
 
 - [United States](https://famousphotographers.biblioverse.org/countries/united-states.html): 5387 names. Top: Stanley Kubrick, George Eastman, Man Ray, Ansel Adams, Moby.
-- [Germany](https://famousphotographers.biblioverse.org/countries/germany.html): 3433 names. Top: Leni Riefenstahl, Eva Braun, Max Wolf, Anselm Kiefer, Robert Rauschenberg.
+- [Germany](https://famousphotographers.biblioverse.org/countries/germany.html): 3432 names. Top: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [France](https://famousphotographers.biblioverse.org/countries/france.html): 2426 names. Top: Louis Daguerre, Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
 - [Brazil](https://famousphotographers.biblioverse.org/countries/brazil.html): 1881 names. Top: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
 - [United Kingdom](https://famousphotographers.biblioverse.org/countries/united-kingdom.html): 1717 names. Top: John Frederick William Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.

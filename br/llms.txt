@@ -1,18 +1,18 @@
 # Fotógrafos Famosos
 
-> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40531 nomes. Um projeto da BiblioVerse.
+> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40530 nomes. Um projeto da BiblioVerse.
 
 ## Respostas rápidas
 
-- Quem são os fotógrafos mais famosos? Pelo número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026, e deixando de fora quem leva asterisco, os primeiros são Louis Daguerre, John Herschel, Abbas Kiarostami.
+- Quem são os fotógrafos mais famosos? Pelo número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026, e deixando de fora quem leva asterisco, os primeiros são Louis Daguerre, Félix Nadar, Man Ray.
 - Como o ranking é feito? A ordem segue o número de idiomas com artigo na Wikipédia sobre a pessoa. Mede fama, não qualidade. Nas listas de plataforma, o número de seguidores informado pela fonte vem antes.
 - O que quer dizer o asterisco? A pessoa não é conhecida em primeiro lugar pela fotografia.
 - Que gêneros têm ranking próprio? Retrato, Fotojornalismo, Documental, Paisagem, Moda, Rua, Natureza e vida selvagem, Artística e conceitual, Arquitetura, Publicidade, Nu e boudoir, Guerra, Casamento, Esportes, Viagem, Música e shows, Subaquática, Aérea e drone, Macro, Astrofotografia, Preto e branco, Fotografia analógica.
 
 ## Rankings gerais e listas especiais
 
-- [Ranking geral](https://famousphotographers.biblioverse.org/br/fotografos.html): 30455 nomes. Primeiros: Stanley Kubrick, Leni Riefenstahl, Eva Braun, Louis Daguerre, John Herschel, Abbas Kiarostami, Félix Nadar, George Eastman, Man Ray, Ansel Adams.
-- [Fotógrafas](https://famousphotographers.biblioverse.org/br/listas/mulheres.html): 6402 nomes. Primeiros: Leni Riefenstahl, Eva Braun, Agnès Varda, Dorothea Lange, Annie Leibovitz, Lee Miller, Anna Atkins, Cindy Sherman, Julia Margaret Cameron, Vivian Maier.
+- [Ranking geral](https://famousphotographers.biblioverse.org/br/fotografos.html): 30454 nomes. Primeiros: Stanley Kubrick, Leni Riefenstahl, Louis Daguerre, John Herschel, Abbas Kiarostami, Félix Nadar, George Eastman, Man Ray, Ansel Adams, Agnès Varda.
+- [Fotógrafas](https://famousphotographers.biblioverse.org/br/listas/mulheres.html): 6401 nomes. Primeiros: Leni Riefenstahl, Agnès Varda, Dorothea Lange, Annie Leibovitz, Lee Miller, Anna Atkins, Cindy Sherman, Julia Margaret Cameron, Vivian Maier, Linda McCartney.
 - [Fotógrafos nascidos antes de 1880](https://famousphotographers.biblioverse.org/br/listas/seculo-19.html): 4368 nomes. Primeiros: Louis Daguerre, John Herschel, Félix Nadar, George Eastman, Constantin Brâncuși, Serguéi Mijáilovich Prokudin-Gorskii, Edward Barnard, Max Wolf, Eadweard Muybridge, Alfred Stieglitz.
 - [Fotógrafos premiados](https://famousphotographers.biblioverse.org/br/listas/premiados.html): 810 nomes. Primeiros: Ansel Adams, Henri Cartier-Bresson, David Hockney, Ai Weiwei, Robert Capa, Kevin Carter, Annie Leibovitz, Robert Doisneau, Anselm Kiefer, Sebastião Salgado.
 - [Fotógrafos negros](https://famousphotographers.biblioverse.org/br/listas/negros.html): 535 nomes. Primeiros: Gordon Parks, Zanele Muholi, Taiye Selasi, Malick Sidibé, Andrés Serrano, Teju Cole, Yinka Shonibare, Peter Magubane, Aisha Augie-Kuta, Lorna Simpson.
@@ -108,7 +108,7 @@
 ## Países
 
 - [Estados Unidos](https://famousphotographers.biblioverse.org/br/paises/estados-unidos.html): 5387 nomes. Primeiros: Stanley Kubrick, George Eastman, Man Ray, Ansel Adams, Moby.
-- [Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html): 3433 nomes. Primeiros: Leni Riefenstahl, Eva Braun, Max Wolf, Anselm Kiefer, Robert Rauschenberg.
+- [Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html): 3432 nomes. Primeiros: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [França](https://famousphotographers.biblioverse.org/br/paises/franca.html): 2426 nomes. Primeiros: Louis Daguerre, Félix Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
 - [Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html): 1881 nomes. Primeiros: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
 - [Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html): 1717 nomes. Primeiros: John Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
