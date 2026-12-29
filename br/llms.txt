@@ -1,6 +1,6 @@
 # Fotógrafos Famosos
 
-> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 39928 nomes. Um projeto da BiblioVerse.
+> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 40531 nomes. Um projeto da BiblioVerse.
 
 ## Listas
 
@@ -61,6 +61,8 @@
 - [Fotógrafos famosos: Viagem](https://famousphotographers.biblioverse.org/br/generos/travel.html)
 - [Fotógrafos famosos: Subaquática](https://famousphotographers.biblioverse.org/br/generos/underwater.html)
 - [Fotógrafos famosos: Guerra](https://famousphotographers.biblioverse.org/br/generos/war.html)
+- [Fotógrafos famosos: Casamento (501–1000)](https://famousphotographers.biblioverse.org/br/generos/wedding-2.html)
+- [Fotógrafos famosos: Casamento (1001–1088)](https://famousphotographers.biblioverse.org/br/generos/wedding-3.html)
 - [Fotógrafos famosos: Casamento](https://famousphotographers.biblioverse.org/br/generos/wedding.html)
 - [Fotógrafos famosos: Natureza e vida selvagem (501–642)](https://famousphotographers.biblioverse.org/br/generos/wildlife-nature-2.html)
 - [Fotógrafos famosos: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/generos/wildlife-nature.html)
@@ -207,7 +209,7 @@
 - [Fotógrafos famosos: Argélia](https://famousphotographers.biblioverse.org/br/paises/argelia.html)
 - [Fotógrafos famosos: Argentina](https://famousphotographers.biblioverse.org/br/paises/argentina.html)
 - [Fotógrafos famosos: Armênia](https://famousphotographers.biblioverse.org/br/paises/armenia.html)
-- [Fotógrafos famosos: Austrália (501–520)](https://famousphotographers.biblioverse.org/br/paises/australia-2.html)
+- [Fotógrafos famosos: Austrália (501–529)](https://famousphotographers.biblioverse.org/br/paises/australia-2.html)
 - [Fotógrafos famosos: Austrália](https://famousphotographers.biblioverse.org/br/paises/australia.html)
 - [Fotógrafos famosos: Áustria (501–642)](https://famousphotographers.biblioverse.org/br/paises/austria-2.html)
 - [Fotógrafos famosos: Áustria-Hungria](https://famousphotographers.biblioverse.org/br/paises/austria-hungria.html)
@@ -234,7 +236,7 @@
 - [Fotógrafos famosos: Cabo Verde](https://famousphotographers.biblioverse.org/br/paises/cabo-verde.html)
 - [Fotógrafos famosos: Camarões](https://famousphotographers.biblioverse.org/br/paises/camaroes.html)
 - [Fotógrafos famosos: Camboja](https://famousphotographers.biblioverse.org/br/paises/camboja.html)
-- [Fotógrafos famosos: Canadá (501–708)](https://famousphotographers.biblioverse.org/br/paises/canada-2.html)
+- [Fotógrafos famosos: Canadá (501–710)](https://famousphotographers.biblioverse.org/br/paises/canada-2.html)
 - [Fotógrafos famosos: Canadá](https://famousphotographers.biblioverse.org/br/paises/canada.html)
 - [Fotógrafos famosos: Catar](https://famousphotographers.biblioverse.org/br/paises/catar.html)
 - [Fotógrafos famosos: Cazaquistão](https://famousphotographers.biblioverse.org/br/paises/cazaquistao.html)
@@ -267,7 +269,7 @@
 - [Fotógrafos famosos: Essuatíni](https://famousphotographers.biblioverse.org/br/paises/essuatini.html)
 - [Fotógrafos famosos: Estado da Palestina](https://famousphotographers.biblioverse.org/br/paises/estado-da-palestina.html)
 - [Fotógrafos famosos: Estados Unidos (4501–5000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-10.html)
-- [Fotógrafos famosos: Estados Unidos (5001–5383)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-11.html)
+- [Fotógrafos famosos: Estados Unidos (5001–5387)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-11.html)
 - [Fotógrafos famosos: Estados Unidos (501–1000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-2.html)
 - [Fotógrafos famosos: Estados Unidos (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-3.html)
 - [Fotógrafos famosos: Estados Unidos (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-4.html)
@@ -286,7 +288,7 @@
 - [Fotógrafos famosos: França (501–1000)](https://famousphotographers.biblioverse.org/br/paises/franca-2.html)
 - [Fotógrafos famosos: França (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/franca-3.html)
 - [Fotógrafos famosos: França (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/franca-4.html)
-- [Fotógrafos famosos: França (2001–2422)](https://famousphotographers.biblioverse.org/br/paises/franca-5.html)
+- [Fotógrafos famosos: França (2001–2426)](https://famousphotographers.biblioverse.org/br/paises/franca-5.html)
 - [Fotógrafos famosos: França](https://famousphotographers.biblioverse.org/br/paises/franca.html)
 - [Fotógrafos famosos: Gabão](https://famousphotographers.biblioverse.org/br/paises/gabao.html)
 - [Fotógrafos famosos: Gâmbia](https://famousphotographers.biblioverse.org/br/paises/gambia.html)
@@ -317,7 +319,7 @@
 - [Fotógrafos famosos: Islândia](https://famousphotographers.biblioverse.org/br/paises/islandia.html)
 - [Fotógrafos famosos: Israel](https://famousphotographers.biblioverse.org/br/paises/israel.html)
 - [Fotógrafos famosos: Itália (501–1000)](https://famousphotographers.biblioverse.org/br/paises/italia-2.html)
-- [Fotógrafos famosos: Itália (1001–1023)](https://famousphotographers.biblioverse.org/br/paises/italia-3.html)
+- [Fotógrafos famosos: Itália (1001–1024)](https://famousphotographers.biblioverse.org/br/paises/italia-3.html)
 - [Fotógrafos famosos: Itália](https://famousphotographers.biblioverse.org/br/paises/italia.html)
 - [Fotógrafos famosos: Jamaica](https://famousphotographers.biblioverse.org/br/paises/jamaica.html)
 - [Fotógrafos famosos: Japão (501–1000)](https://famousphotographers.biblioverse.org/br/paises/japao-2.html)
@@ -384,7 +386,7 @@
 - [Fotógrafos famosos: Reino dos Sérvios, Croatas e Eslovenos](https://famousphotographers.biblioverse.org/br/paises/reino-dos-servios-croatas-e-eslovenos.html)
 - [Fotógrafos famosos: Reino Unido (501–1000)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-2.html)
 - [Fotógrafos famosos: Reino Unido (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-3.html)
-- [Fotógrafos famosos: Reino Unido (1501–1715)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-4.html)
+- [Fotógrafos famosos: Reino Unido (1501–1717)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-4.html)
 - [Fotógrafos famosos: Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html)
 - [Fotógrafos famosos: República Centro-Africana](https://famousphotographers.biblioverse.org/br/paises/republica-centro-africana.html)
 - [Fotógrafos famosos: República Democrática do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-democratica-do-congo.html)
