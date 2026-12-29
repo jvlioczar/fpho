@@ -35,7 +35,6 @@
 - [Famous photographers: Advertising](https://famousphotographers.biblioverse.org/genres/advertising.html)
 - [Famous photographers: Aerial and drone](https://famousphotographers.biblioverse.org/genres/aerial.html)
 - [Famous photographers: Film photography](https://famousphotographers.biblioverse.org/genres/analog.html)
-- [Famous photographers: Architecture (501–501)](https://famousphotographers.biblioverse.org/genres/architecture-2.html)
 - [Famous photographers: Architecture](https://famousphotographers.biblioverse.org/genres/architecture.html)
 - [Famous photographers: Astrophotography](https://famousphotographers.biblioverse.org/genres/astrophotography.html)
 - [Famous photographers: Black and white](https://famousphotographers.biblioverse.org/genres/black-and-white.html)
