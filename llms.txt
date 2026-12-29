@@ -1,6 +1,6 @@
 # Famous Photographers
 
-> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40530 names. A BiblioVerse project.
+> Rankings of photographers by genre, country, platform and award. The order follows the number of Wikipedia languages with an article, counted on 28 December 2026: it measures fame, not quality. 40533 names. A BiblioVerse project.
 
 ## Quick answers
 
@@ -110,7 +110,7 @@
 - [United States](https://famousphotographers.biblioverse.org/countries/united-states.html): 5387 names. Top: Stanley Kubrick, George Eastman, Man Ray, Ansel Adams, Moby.
 - [Germany](https://famousphotographers.biblioverse.org/countries/germany.html): 3432 names. Top: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [France](https://famousphotographers.biblioverse.org/countries/france.html): 2426 names. Top: Louis Daguerre, Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
-- [Brazil](https://famousphotographers.biblioverse.org/countries/brazil.html): 1881 names. Top: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
+- [Brazil](https://famousphotographers.biblioverse.org/countries/brazil.html): 1884 names. Top: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
 - [United Kingdom](https://famousphotographers.biblioverse.org/countries/united-kingdom.html): 1717 names. Top: John Frederick William Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
 - [Japan](https://famousphotographers.biblioverse.org/countries/japan.html): 1481 names. Top: Kōbō Abe, Nobuyoshi Araki, Hiroshi Sugimoto, Daidō Moriyama, Kenji Nagai.
 - [Spain](https://famousphotographers.biblioverse.org/countries/spain.html): 1289 names. Top: Carlos Saura, Juan de Borbón y Bragança, Mariano Fortuny, Francisco Boix, Cristina García Rodero.

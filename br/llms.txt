@@ -1,6 +1,6 @@
 # Fotógrafos Famosos
 
-> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40530 nomes. Um projeto da BiblioVerse.
+> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40533 nomes. Um projeto da BiblioVerse.
 
 ## Respostas rápidas
 
@@ -110,7 +110,7 @@
 - [Estados Unidos](https://famousphotographers.biblioverse.org/br/paises/estados-unidos.html): 5387 nomes. Primeiros: Stanley Kubrick, George Eastman, Man Ray, Ansel Adams, Moby.
 - [Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html): 3432 nomes. Primeiros: Leni Riefenstahl, Max Wolf, Anselm Kiefer, Robert Rauschenberg, Gerda Taro.
 - [França](https://famousphotographers.biblioverse.org/br/paises/franca.html): 2426 nomes. Primeiros: Louis Daguerre, Félix Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
-- [Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html): 1881 nomes. Primeiros: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
+- [Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html): 1884 nomes. Primeiros: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
 - [Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html): 1717 nomes. Primeiros: John Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
 - [Japão](https://famousphotographers.biblioverse.org/br/paises/japao.html): 1481 nomes. Primeiros: Kobo Abe, Araki Nobuyoshi, Hiroshi Sugimoto, Moriyama Daido, Kenji Nagai.
 - [Espanha](https://famousphotographers.biblioverse.org/br/paises/espanha.html): 1289 nomes. Primeiros: Carlos Saura, João, Conde de Montizón, Mariano Fortuny y Madrazo, Francisco Boix, Cristina Garcia Rodero.
