@@ -1,13 +1,13 @@
 # Fotógrafos Famosos
 
-> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 38274 nomes. Um projeto da BiblioVerse.
+> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 38546 nomes. Um projeto da BiblioVerse.
 
 ## Listas
 
 - [Fotógrafas famosas (4501–5000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-10.html)
 - [Fotógrafas famosas (5001–5500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-11.html)
 - [Fotógrafas famosas (5501–6000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-12.html)
-- [Fotógrafas famosas (6001–6374)](https://famousphotographers.biblioverse.org/br/listas/mulheres-13.html)
+- [Fotógrafas famosas (6001–6378)](https://famousphotographers.biblioverse.org/br/listas/mulheres-13.html)
 - [Fotógrafas famosas (501–1000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-2.html)
 - [Fotógrafas famosas (1001–1500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-3.html)
 - [Fotógrafas famosas (1501–2000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-4.html)
@@ -17,6 +17,8 @@
 - [Fotógrafas famosas (3501–4000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-8.html)
 - [Fotógrafas famosas (4001–4500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-9.html)
 - [Fotógrafas famosas](https://famousphotographers.biblioverse.org/br/listas/mulheres.html)
+- [Fotógrafos negros (501–535)](https://famousphotographers.biblioverse.org/br/listas/negros-2.html)
+- [Fotógrafos negros](https://famousphotographers.biblioverse.org/br/listas/negros.html)
 - [Fotógrafos premiados (501–810)](https://famousphotographers.biblioverse.org/br/listas/premiados-2.html)
 - [Fotógrafos premiados](https://famousphotographers.biblioverse.org/br/listas/premiados.html)
 - [Fotógrafos nascidos antes de 1880 (501–1000)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-2.html)
@@ -38,7 +40,7 @@
 - [Fotógrafos famosos: Documental (501–667)](https://famousphotographers.biblioverse.org/br/generos/documentary-2.html)
 - [Fotógrafos famosos: Documental](https://famousphotographers.biblioverse.org/br/generos/documentary.html)
 - [Fotógrafos famosos: Moda](https://famousphotographers.biblioverse.org/br/generos/fashion.html)
-- [Fotógrafos famosos: Artística e conceitual (501–664)](https://famousphotographers.biblioverse.org/br/generos/fine-art-2.html)
+- [Fotógrafos famosos: Artística e conceitual (501–665)](https://famousphotographers.biblioverse.org/br/generos/fine-art-2.html)
 - [Fotógrafos famosos: Artística e conceitual](https://famousphotographers.biblioverse.org/br/generos/fine-art.html)
 - [Fotógrafos famosos: Paisagem (501–524)](https://famousphotographers.biblioverse.org/br/generos/landscape-2.html)
 - [Fotógrafos famosos: Paisagem](https://famousphotographers.biblioverse.org/br/generos/landscape.html)
@@ -49,7 +51,7 @@
 - [Fotógrafos famosos: Nu e boudoir](https://famousphotographers.biblioverse.org/br/generos/nude.html)
 - [Fotógrafos famosos: Fotojornalismo (501–670)](https://famousphotographers.biblioverse.org/br/generos/photojournalism-2.html)
 - [Fotógrafos famosos: Fotojornalismo](https://famousphotographers.biblioverse.org/br/generos/photojournalism.html)
-- [Fotógrafos famosos: Retrato (501–853)](https://famousphotographers.biblioverse.org/br/generos/portrait-2.html)
+- [Fotógrafos famosos: Retrato (501–854)](https://famousphotographers.biblioverse.org/br/generos/portrait-2.html)
 - [Fotógrafos famosos: Retrato](https://famousphotographers.biblioverse.org/br/generos/portrait.html)
 - [Fotógrafos famosos: Esportes](https://famousphotographers.biblioverse.org/br/generos/sports.html)
 - [Fotógrafos famosos: Rua](https://famousphotographers.biblioverse.org/br/generos/street.html)
@@ -256,7 +258,7 @@
 - [Fotógrafos famosos: Essuatíni](https://famousphotographers.biblioverse.org/br/paises/essuatini.html)
 - [Fotógrafos famosos: Estado da Palestina](https://famousphotographers.biblioverse.org/br/paises/estado-da-palestina.html)
 - [Fotógrafos famosos: Estados Unidos (4501–5000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-10.html)
-- [Fotógrafos famosos: Estados Unidos (5001–5259)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-11.html)
+- [Fotógrafos famosos: Estados Unidos (5001–5273)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-11.html)
 - [Fotógrafos famosos: Estados Unidos (501–1000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-2.html)
 - [Fotógrafos famosos: Estados Unidos (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-3.html)
 - [Fotógrafos famosos: Estados Unidos (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-4.html)
@@ -372,7 +374,7 @@
 - [Fotógrafos famosos: Reino dos Sérvios, Croatas e Eslovenos](https://famousphotographers.biblioverse.org/br/paises/reino-dos-servios-croatas-e-eslovenos.html)
 - [Fotógrafos famosos: Reino Unido (501–1000)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-2.html)
 - [Fotógrafos famosos: Reino Unido (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-3.html)
-- [Fotógrafos famosos: Reino Unido (1501–1637)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-4.html)
+- [Fotógrafos famosos: Reino Unido (1501–1641)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-4.html)
 - [Fotógrafos famosos: Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html)
 - [Fotógrafos famosos: República Centro-Africana](https://famousphotographers.biblioverse.org/br/paises/republica-centro-africana.html)
 - [Fotógrafos famosos: República Democrática do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-democratica-do-congo.html)

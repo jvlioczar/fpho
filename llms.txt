@@ -1,6 +1,6 @@
 # Famous Photographers
 
-> Lists of photographers by country, genre, social network and award. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 38274 names. A BiblioVerse project.
+> Lists of photographers by country, genre, social network and award. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 38546 names. A BiblioVerse project.
 
 ## Lists
 
@@ -15,10 +15,12 @@
 - [Photographers born before 1880](https://famousphotographers.biblioverse.org/lists/19th-century.html)
 - [Award-winning photographers (501–810)](https://famousphotographers.biblioverse.org/lists/award-winners-2.html)
 - [Award-winning photographers](https://famousphotographers.biblioverse.org/lists/award-winners.html)
+- [Black photographers (501–535)](https://famousphotographers.biblioverse.org/lists/black-2.html)
+- [Black photographers](https://famousphotographers.biblioverse.org/lists/black.html)
 - [Famous women photographers (4501–5000)](https://famousphotographers.biblioverse.org/lists/women-10.html)
 - [Famous women photographers (5001–5500)](https://famousphotographers.biblioverse.org/lists/women-11.html)
 - [Famous women photographers (5501–6000)](https://famousphotographers.biblioverse.org/lists/women-12.html)
-- [Famous women photographers (6001–6374)](https://famousphotographers.biblioverse.org/lists/women-13.html)
+- [Famous women photographers (6001–6378)](https://famousphotographers.biblioverse.org/lists/women-13.html)
 - [Famous women photographers (501–1000)](https://famousphotographers.biblioverse.org/lists/women-2.html)
 - [Famous women photographers (1001–1500)](https://famousphotographers.biblioverse.org/lists/women-3.html)
 - [Famous women photographers (1501–2000)](https://famousphotographers.biblioverse.org/lists/women-4.html)
@@ -38,7 +40,7 @@
 - [Famous photographers: Documentary (501–667)](https://famousphotographers.biblioverse.org/genres/documentary-2.html)
 - [Famous photographers: Documentary](https://famousphotographers.biblioverse.org/genres/documentary.html)
 - [Famous photographers: Fashion](https://famousphotographers.biblioverse.org/genres/fashion.html)
-- [Famous photographers: Fine art and conceptual (501–664)](https://famousphotographers.biblioverse.org/genres/fine-art-2.html)
+- [Famous photographers: Fine art and conceptual (501–665)](https://famousphotographers.biblioverse.org/genres/fine-art-2.html)
 - [Famous photographers: Fine art and conceptual](https://famousphotographers.biblioverse.org/genres/fine-art.html)
 - [Famous photographers: Landscape (501–524)](https://famousphotographers.biblioverse.org/genres/landscape-2.html)
 - [Famous photographers: Landscape](https://famousphotographers.biblioverse.org/genres/landscape.html)
@@ -49,7 +51,7 @@
 - [Famous photographers: Nude and boudoir](https://famousphotographers.biblioverse.org/genres/nude.html)
 - [Famous photographers: Photojournalism (501–670)](https://famousphotographers.biblioverse.org/genres/photojournalism-2.html)
 - [Famous photographers: Photojournalism](https://famousphotographers.biblioverse.org/genres/photojournalism.html)
-- [Famous photographers: Portrait (501–853)](https://famousphotographers.biblioverse.org/genres/portrait-2.html)
+- [Famous photographers: Portrait (501–854)](https://famousphotographers.biblioverse.org/genres/portrait-2.html)
 - [Famous photographers: Portrait](https://famousphotographers.biblioverse.org/genres/portrait.html)
 - [Famous photographers: Sports](https://famousphotographers.biblioverse.org/genres/sports.html)
 - [Famous photographers: Street](https://famousphotographers.biblioverse.org/genres/street.html)
@@ -408,10 +410,10 @@
 - [Famous photographers: United Arab Emirates](https://famousphotographers.biblioverse.org/countries/united-arab-emirates.html)
 - [Famous photographers: United Kingdom (501–1000)](https://famousphotographers.biblioverse.org/countries/united-kingdom-2.html)
 - [Famous photographers: United Kingdom (1001–1500)](https://famousphotographers.biblioverse.org/countries/united-kingdom-3.html)
-- [Famous photographers: United Kingdom (1501–1637)](https://famousphotographers.biblioverse.org/countries/united-kingdom-4.html)
+- [Famous photographers: United Kingdom (1501–1641)](https://famousphotographers.biblioverse.org/countries/united-kingdom-4.html)
 - [Famous photographers: United Kingdom](https://famousphotographers.biblioverse.org/countries/united-kingdom.html)
 - [Famous photographers: United States (4501–5000)](https://famousphotographers.biblioverse.org/countries/united-states-10.html)
-- [Famous photographers: United States (5001–5259)](https://famousphotographers.biblioverse.org/countries/united-states-11.html)
+- [Famous photographers: United States (5001–5273)](https://famousphotographers.biblioverse.org/countries/united-states-11.html)
 - [Famous photographers: United States (501–1000)](https://famousphotographers.biblioverse.org/countries/united-states-2.html)
 - [Famous photographers: United States (1001–1500)](https://famousphotographers.biblioverse.org/countries/united-states-3.html)
 - [Famous photographers: United States (1501–2000)](https://famousphotographers.biblioverse.org/countries/united-states-4.html)
