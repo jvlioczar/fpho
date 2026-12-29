@@ -1,0 +1,1 @@
+{"name": "Famous Photographers", "short_name": "Photographers", "lang": "en", "start_url": "/", "display": "browser", "background_color": "#fbf6f1", "theme_color": "#f8e3cf", "icons": [{"src": "/assets/icone-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icone-512.png", "sizes": "512x512", "type": "image/png"}]}

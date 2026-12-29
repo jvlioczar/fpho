@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://famousphotographers.biblioverse.org/sitemap.xml
