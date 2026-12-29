@@ -1,6 +1,6 @@
 # Fotógrafos Famosos
 
-> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 39731 nomes. Um projeto da BiblioVerse.
+> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 39732 nomes. Um projeto da BiblioVerse.
 
 ## Listas
 
@@ -53,7 +53,7 @@
 - [Fotógrafos famosos: Nu e boudoir](https://famousphotographers.biblioverse.org/br/generos/nude.html)
 - [Fotógrafos famosos: Fotojornalismo (501–763)](https://famousphotographers.biblioverse.org/br/generos/photojournalism-2.html)
 - [Fotógrafos famosos: Fotojornalismo](https://famousphotographers.biblioverse.org/br/generos/photojournalism.html)
-- [Fotógrafos famosos: Retrato (501–909)](https://famousphotographers.biblioverse.org/br/generos/portrait-2.html)
+- [Fotógrafos famosos: Retrato (501–910)](https://famousphotographers.biblioverse.org/br/generos/portrait-2.html)
 - [Fotógrafos famosos: Retrato](https://famousphotographers.biblioverse.org/br/generos/portrait.html)
 - [Fotógrafos famosos: Esportes](https://famousphotographers.biblioverse.org/br/generos/sports.html)
 - [Fotógrafos famosos: Rua (501–639)](https://famousphotographers.biblioverse.org/br/generos/street-2.html)
@@ -282,7 +282,7 @@
 - [Fotógrafos famosos: França (501–1000)](https://famousphotographers.biblioverse.org/br/paises/franca-2.html)
 - [Fotógrafos famosos: França (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/franca-3.html)
 - [Fotógrafos famosos: França (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/franca-4.html)
-- [Fotógrafos famosos: França (2001–2411)](https://famousphotographers.biblioverse.org/br/paises/franca-5.html)
+- [Fotógrafos famosos: França (2001–2412)](https://famousphotographers.biblioverse.org/br/paises/franca-5.html)
 - [Fotógrafos famosos: França](https://famousphotographers.biblioverse.org/br/paises/franca.html)
 - [Fotógrafos famosos: Gabão](https://famousphotographers.biblioverse.org/br/paises/gabao.html)
 - [Fotógrafos famosos: Gâmbia](https://famousphotographers.biblioverse.org/br/paises/gambia.html)

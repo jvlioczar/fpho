@@ -1,6 +1,6 @@
 # Famous Photographers
 
-> Lists of photographers by country, genre, social network and award. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 39731 names. A BiblioVerse project.
+> Lists of photographers by country, genre, social network and award. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 39732 names. A BiblioVerse project.
 
 ## Lists
 
@@ -53,7 +53,7 @@
 - [Famous photographers: Nude and boudoir](https://famousphotographers.biblioverse.org/genres/nude.html)
 - [Famous photographers: Photojournalism (501–763)](https://famousphotographers.biblioverse.org/genres/photojournalism-2.html)
 - [Famous photographers: Photojournalism](https://famousphotographers.biblioverse.org/genres/photojournalism.html)
-- [Famous photographers: Portrait (501–909)](https://famousphotographers.biblioverse.org/genres/portrait-2.html)
+- [Famous photographers: Portrait (501–910)](https://famousphotographers.biblioverse.org/genres/portrait-2.html)
 - [Famous photographers: Portrait](https://famousphotographers.biblioverse.org/genres/portrait.html)
 - [Famous photographers: Sports](https://famousphotographers.biblioverse.org/genres/sports.html)
 - [Famous photographers: Street (501–639)](https://famousphotographers.biblioverse.org/genres/street-2.html)
@@ -256,7 +256,7 @@
 - [Famous photographers: France (501–1000)](https://famousphotographers.biblioverse.org/countries/france-2.html)
 - [Famous photographers: France (1001–1500)](https://famousphotographers.biblioverse.org/countries/france-3.html)
 - [Famous photographers: France (1501–2000)](https://famousphotographers.biblioverse.org/countries/france-4.html)
-- [Famous photographers: France (2001–2411)](https://famousphotographers.biblioverse.org/countries/france-5.html)
+- [Famous photographers: France (2001–2412)](https://famousphotographers.biblioverse.org/countries/france-5.html)
 - [Famous photographers: France](https://famousphotographers.biblioverse.org/countries/france.html)
 - [Famous photographers: Gabon](https://famousphotographers.biblioverse.org/countries/gabon.html)
 - [Famous photographers: Gambia](https://famousphotographers.biblioverse.org/countries/gambia.html)
