@@ -1,444 +1,320 @@
 # Fotógrafos Famosos
 
-> Listas de fotógrafos por país, gênero, rede social e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 40531 nomes. Um projeto da BiblioVerse.
+> Rankings de fotógrafos por gênero, país, plataforma e prêmio. A ordem segue o número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026: mede fama, não qualidade. 40531 nomes. Um projeto da BiblioVerse.
 
-## Listas
+## Respostas rápidas
 
-- [Fotógrafos mortos em serviço](https://famousphotographers.biblioverse.org/br/listas/mortos-em-servico.html)
-- [Fotógrafas (4501–5000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-10.html)
-- [Fotógrafas (5001–5500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-11.html)
-- [Fotógrafas (5501–6000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-12.html)
-- [Fotógrafas (6001–6402)](https://famousphotographers.biblioverse.org/br/listas/mulheres-13.html)
-- [Fotógrafas (501–1000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-2.html)
-- [Fotógrafas (1001–1500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-3.html)
-- [Fotógrafas (1501–2000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-4.html)
-- [Fotógrafas (2001–2500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-5.html)
-- [Fotógrafas (2501–3000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-6.html)
-- [Fotógrafas (3001–3500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-7.html)
-- [Fotógrafas (3501–4000)](https://famousphotographers.biblioverse.org/br/listas/mulheres-8.html)
-- [Fotógrafas (4001–4500)](https://famousphotographers.biblioverse.org/br/listas/mulheres-9.html)
-- [Fotógrafas](https://famousphotographers.biblioverse.org/br/listas/mulheres.html)
-- [Fotógrafos negros (501–535)](https://famousphotographers.biblioverse.org/br/listas/negros-2.html)
-- [Fotógrafos negros](https://famousphotographers.biblioverse.org/br/listas/negros.html)
-- [Fotógrafos premiados (501–810)](https://famousphotographers.biblioverse.org/br/listas/premiados-2.html)
-- [Fotógrafos premiados](https://famousphotographers.biblioverse.org/br/listas/premiados.html)
-- [Fotógrafos nascidos antes de 1880 (501–1000)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-2.html)
-- [Fotógrafos nascidos antes de 1880 (1001–1500)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-3.html)
-- [Fotógrafos nascidos antes de 1880 (1501–2000)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-4.html)
-- [Fotógrafos nascidos antes de 1880 (2001–2500)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-5.html)
-- [Fotógrafos nascidos antes de 1880 (2501–3000)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-6.html)
-- [Fotógrafos nascidos antes de 1880 (3001–3500)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-7.html)
-- [Fotógrafos nascidos antes de 1880 (3501–4000)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-8.html)
-- [Fotógrafos nascidos antes de 1880 (4001–4368)](https://famousphotographers.biblioverse.org/br/listas/seculo-19-9.html)
-- [Fotógrafos nascidos antes de 1880](https://famousphotographers.biblioverse.org/br/listas/seculo-19.html)
-- [Fotógrafos famosos: Publicidade (501–593)](https://famousphotographers.biblioverse.org/br/generos/advertising-2.html)
-- [Fotógrafos famosos: Publicidade](https://famousphotographers.biblioverse.org/br/generos/advertising.html)
-- [Fotógrafos famosos: Aérea e drone](https://famousphotographers.biblioverse.org/br/generos/aerial.html)
-- [Fotógrafos famosos: Fotografia analógica](https://famousphotographers.biblioverse.org/br/generos/analog.html)
-- [Fotógrafos famosos: Arquitetura](https://famousphotographers.biblioverse.org/br/generos/architecture.html)
-- [Fotógrafos famosos: Astrofotografia](https://famousphotographers.biblioverse.org/br/generos/astrophotography.html)
-- [Fotógrafos famosos: Preto e branco](https://famousphotographers.biblioverse.org/br/generos/black-and-white.html)
-- [Fotógrafos famosos: Documental (501–715)](https://famousphotographers.biblioverse.org/br/generos/documentary-2.html)
-- [Fotógrafos famosos: Documental](https://famousphotographers.biblioverse.org/br/generos/documentary.html)
-- [Fotógrafos famosos: Moda (501–522)](https://famousphotographers.biblioverse.org/br/generos/fashion-2.html)
-- [Fotógrafos famosos: Moda](https://famousphotographers.biblioverse.org/br/generos/fashion.html)
-- [Fotógrafos famosos: Artística e conceitual (501–709)](https://famousphotographers.biblioverse.org/br/generos/fine-art-2.html)
-- [Fotógrafos famosos: Artística e conceitual](https://famousphotographers.biblioverse.org/br/generos/fine-art.html)
-- [Fotógrafos famosos: Paisagem (501–581)](https://famousphotographers.biblioverse.org/br/generos/landscape-2.html)
-- [Fotógrafos famosos: Paisagem](https://famousphotographers.biblioverse.org/br/generos/landscape.html)
-- [Fotógrafos famosos: Macro](https://famousphotographers.biblioverse.org/br/generos/macro.html)
-- [Fotógrafos famosos: Música e shows](https://famousphotographers.biblioverse.org/br/generos/music.html)
-- [Fotógrafos famosos: Nu e boudoir (501–1000)](https://famousphotographers.biblioverse.org/br/generos/nude-2.html)
-- [Fotógrafos famosos: Nu e boudoir (1001–1248)](https://famousphotographers.biblioverse.org/br/generos/nude-3.html)
-- [Fotógrafos famosos: Nu e boudoir](https://famousphotographers.biblioverse.org/br/generos/nude.html)
-- [Fotógrafos famosos: Fotojornalismo (501–772)](https://famousphotographers.biblioverse.org/br/generos/photojournalism-2.html)
-- [Fotógrafos famosos: Fotojornalismo](https://famousphotographers.biblioverse.org/br/generos/photojournalism.html)
-- [Fotógrafos famosos: Retrato (501–940)](https://famousphotographers.biblioverse.org/br/generos/portrait-2.html)
-- [Fotógrafos famosos: Retrato](https://famousphotographers.biblioverse.org/br/generos/portrait.html)
-- [Fotógrafos famosos: Esportes](https://famousphotographers.biblioverse.org/br/generos/sports.html)
-- [Fotógrafos famosos: Rua (501–645)](https://famousphotographers.biblioverse.org/br/generos/street-2.html)
-- [Fotógrafos famosos: Rua](https://famousphotographers.biblioverse.org/br/generos/street.html)
-- [Fotógrafos famosos: Viagem](https://famousphotographers.biblioverse.org/br/generos/travel.html)
-- [Fotógrafos famosos: Subaquática](https://famousphotographers.biblioverse.org/br/generos/underwater.html)
-- [Fotógrafos famosos: Guerra](https://famousphotographers.biblioverse.org/br/generos/war.html)
-- [Fotógrafos famosos: Casamento (501–1000)](https://famousphotographers.biblioverse.org/br/generos/wedding-2.html)
-- [Fotógrafos famosos: Casamento (1001–1088)](https://famousphotographers.biblioverse.org/br/generos/wedding-3.html)
-- [Fotógrafos famosos: Casamento](https://famousphotographers.biblioverse.org/br/generos/wedding.html)
-- [Fotógrafos famosos: Natureza e vida selvagem (501–642)](https://famousphotographers.biblioverse.org/br/generos/wildlife-nature-2.html)
-- [Fotógrafos famosos: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/generos/wildlife-nature.html)
-- [Fotógrafos no 500px: Publicidade](https://famousphotographers.biblioverse.org/br/redes/500px-advertising.html)
-- [Fotógrafos no 500px: Aérea e drone](https://famousphotographers.biblioverse.org/br/redes/500px-aerial.html)
-- [Fotógrafos no 500px: Fotografia analógica](https://famousphotographers.biblioverse.org/br/redes/500px-analog.html)
-- [Fotógrafos no 500px: Arquitetura](https://famousphotographers.biblioverse.org/br/redes/500px-architecture.html)
-- [Fotógrafos no 500px: Astrofotografia](https://famousphotographers.biblioverse.org/br/redes/500px-astrophotography.html)
-- [Fotógrafos no 500px: Preto e branco](https://famousphotographers.biblioverse.org/br/redes/500px-black-and-white.html)
-- [Fotógrafos no 500px: Documental](https://famousphotographers.biblioverse.org/br/redes/500px-documentary.html)
-- [Fotógrafos no 500px: Moda](https://famousphotographers.biblioverse.org/br/redes/500px-fashion.html)
-- [Fotógrafos no 500px: Artística e conceitual](https://famousphotographers.biblioverse.org/br/redes/500px-fine-art.html)
-- [Fotógrafos no 500px: Paisagem](https://famousphotographers.biblioverse.org/br/redes/500px-landscape.html)
-- [Fotógrafos no 500px: Macro](https://famousphotographers.biblioverse.org/br/redes/500px-macro.html)
-- [Fotógrafos no 500px: Música e shows](https://famousphotographers.biblioverse.org/br/redes/500px-music.html)
-- [Fotógrafos no 500px: Nu e boudoir](https://famousphotographers.biblioverse.org/br/redes/500px-nude.html)
-- [Fotógrafos no 500px: Fotojornalismo](https://famousphotographers.biblioverse.org/br/redes/500px-photojournalism.html)
-- [Fotógrafos no 500px: Retrato](https://famousphotographers.biblioverse.org/br/redes/500px-portrait.html)
-- [Fotógrafos no 500px: Esportes](https://famousphotographers.biblioverse.org/br/redes/500px-sports.html)
-- [Fotógrafos no 500px: Rua](https://famousphotographers.biblioverse.org/br/redes/500px-street.html)
-- [Fotógrafos no 500px: Viagem](https://famousphotographers.biblioverse.org/br/redes/500px-travel.html)
-- [Fotógrafos no 500px: Subaquática](https://famousphotographers.biblioverse.org/br/redes/500px-underwater.html)
-- [Fotógrafos no 500px: Guerra](https://famousphotographers.biblioverse.org/br/redes/500px-war.html)
-- [Fotógrafos no 500px: Casamento](https://famousphotographers.biblioverse.org/br/redes/500px-wedding.html)
-- [Fotógrafos no 500px: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/redes/500px-wildlife-nature.html)
-- [Fotógrafos no 500px](https://famousphotographers.biblioverse.org/br/redes/500px.html)
-- [Fotógrafos no Behance: Publicidade](https://famousphotographers.biblioverse.org/br/redes/behance-advertising.html)
-- [Fotógrafos no Behance: Aérea e drone](https://famousphotographers.biblioverse.org/br/redes/behance-aerial.html)
-- [Fotógrafos no Behance: Fotografia analógica](https://famousphotographers.biblioverse.org/br/redes/behance-analog.html)
-- [Fotógrafos no Behance: Arquitetura](https://famousphotographers.biblioverse.org/br/redes/behance-architecture.html)
-- [Fotógrafos no Behance: Astrofotografia](https://famousphotographers.biblioverse.org/br/redes/behance-astrophotography.html)
-- [Fotógrafos no Behance: Preto e branco](https://famousphotographers.biblioverse.org/br/redes/behance-black-and-white.html)
-- [Fotógrafos no Behance: Documental](https://famousphotographers.biblioverse.org/br/redes/behance-documentary.html)
-- [Fotógrafos no Behance: Moda](https://famousphotographers.biblioverse.org/br/redes/behance-fashion.html)
-- [Fotógrafos no Behance: Artística e conceitual](https://famousphotographers.biblioverse.org/br/redes/behance-fine-art.html)
-- [Fotógrafos no Behance: Paisagem](https://famousphotographers.biblioverse.org/br/redes/behance-landscape.html)
-- [Fotógrafos no Behance: Macro](https://famousphotographers.biblioverse.org/br/redes/behance-macro.html)
-- [Fotógrafos no Behance: Música e shows](https://famousphotographers.biblioverse.org/br/redes/behance-music.html)
-- [Fotógrafos no Behance: Nu e boudoir (501–912)](https://famousphotographers.biblioverse.org/br/redes/behance-nude-2.html)
-- [Fotógrafos no Behance: Nu e boudoir](https://famousphotographers.biblioverse.org/br/redes/behance-nude.html)
-- [Fotógrafos no Behance: Fotojornalismo](https://famousphotographers.biblioverse.org/br/redes/behance-photojournalism.html)
-- [Fotógrafos no Behance: Retrato](https://famousphotographers.biblioverse.org/br/redes/behance-portrait.html)
-- [Fotógrafos no Behance: Esportes](https://famousphotographers.biblioverse.org/br/redes/behance-sports.html)
-- [Fotógrafos no Behance: Rua](https://famousphotographers.biblioverse.org/br/redes/behance-street.html)
-- [Fotógrafos no Behance: Viagem](https://famousphotographers.biblioverse.org/br/redes/behance-travel.html)
-- [Fotógrafos no Behance: Subaquática](https://famousphotographers.biblioverse.org/br/redes/behance-underwater.html)
-- [Fotógrafos no Behance: Guerra](https://famousphotographers.biblioverse.org/br/redes/behance-war.html)
-- [Fotógrafos no Behance: Casamento](https://famousphotographers.biblioverse.org/br/redes/behance-wedding.html)
-- [Fotógrafos no Behance: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/redes/behance-wildlife-nature.html)
-- [Fotógrafos no Behance](https://famousphotographers.biblioverse.org/br/redes/behance.html)
-- [Fotógrafos no DeviantArt: Moda](https://famousphotographers.biblioverse.org/br/redes/deviantart-fashion.html)
-- [Fotógrafos no DeviantArt: Paisagem](https://famousphotographers.biblioverse.org/br/redes/deviantart-landscape.html)
-- [Fotógrafos no DeviantArt: Macro](https://famousphotographers.biblioverse.org/br/redes/deviantart-macro.html)
-- [Fotógrafos no DeviantArt: Nu e boudoir](https://famousphotographers.biblioverse.org/br/redes/deviantart-nude.html)
-- [Fotógrafos no DeviantArt: Retrato](https://famousphotographers.biblioverse.org/br/redes/deviantart-portrait.html)
-- [Fotógrafos no DeviantArt: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/redes/deviantart-wildlife-nature.html)
-- [Fotógrafos no DeviantArt](https://famousphotographers.biblioverse.org/br/redes/deviantart.html)
-- [Fotógrafos no Flickr: Artística e conceitual](https://famousphotographers.biblioverse.org/br/redes/flickr-fine-art.html)
-- [Fotógrafos no Flickr: Paisagem](https://famousphotographers.biblioverse.org/br/redes/flickr-landscape.html)
-- [Fotógrafos no Flickr: Macro](https://famousphotographers.biblioverse.org/br/redes/flickr-macro.html)
-- [Fotógrafos no Flickr: Música e shows](https://famousphotographers.biblioverse.org/br/redes/flickr-music.html)
-- [Fotógrafos no Flickr: Retrato](https://famousphotographers.biblioverse.org/br/redes/flickr-portrait.html)
-- [Fotógrafos no Flickr: Rua](https://famousphotographers.biblioverse.org/br/redes/flickr-street.html)
-- [Fotógrafos no Flickr: Viagem](https://famousphotographers.biblioverse.org/br/redes/flickr-travel.html)
-- [Fotógrafos no Flickr: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/redes/flickr-wildlife-nature.html)
-- [Fotógrafos no Flickr](https://famousphotographers.biblioverse.org/br/redes/flickr.html)
-- [Fotógrafos no Instagram: Documental](https://famousphotographers.biblioverse.org/br/redes/instagram-documentary.html)
-- [Fotógrafos no Instagram: Moda](https://famousphotographers.biblioverse.org/br/redes/instagram-fashion.html)
-- [Fotógrafos no Instagram: Paisagem](https://famousphotographers.biblioverse.org/br/redes/instagram-landscape.html)
-- [Fotógrafos no Instagram: Fotojornalismo](https://famousphotographers.biblioverse.org/br/redes/instagram-photojournalism.html)
-- [Fotógrafos no Instagram: Retrato](https://famousphotographers.biblioverse.org/br/redes/instagram-portrait.html)
-- [Fotógrafos no Instagram: Rua](https://famousphotographers.biblioverse.org/br/redes/instagram-street.html)
-- [Fotógrafos no Instagram: Viagem](https://famousphotographers.biblioverse.org/br/redes/instagram-travel.html)
-- [Fotógrafos no Instagram: Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/redes/instagram-wildlife-nature.html)
-- [Fotógrafos no Instagram](https://famousphotographers.biblioverse.org/br/redes/instagram.html)
-- [Fotógrafos no VSCO: Retrato](https://famousphotographers.biblioverse.org/br/redes/vsco-portrait.html)
-- [Fotógrafos no VSCO: Viagem](https://famousphotographers.biblioverse.org/br/redes/vsco-travel.html)
-- [Fotógrafos no VSCO](https://famousphotographers.biblioverse.org/br/redes/vsco.html)
-- [AIPS Sport Media Awards](https://famousphotographers.biblioverse.org/br/premios/aips-sport-media-awards.html)
-- [Architectural Photography Awards](https://famousphotographers.biblioverse.org/br/premios/architectural-photography-awards.html)
-- [Astronomy Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/astronomy-photographer-of-the-year.html)
-- [Bowness Photography Prize](https://famousphotographers.biblioverse.org/br/premios/bowness-photography-prize.html)
-- [Deutsche Börse Photography Foundation Prize](https://famousphotographers.biblioverse.org/br/premios/deutsche-borse-photography-foundation-prize.html)
-- [Hasselblad Award](https://famousphotographers.biblioverse.org/br/premios/hasselblad-award.html)
-- [ICP Infinity Award - Art](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-art.html)
-- [ICP Infinity Award - Cornell Capa Award](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-cornell-capa-award.html)
-- [ICP Infinity Award - Lifetime Achievement](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-lifetime-achievement.html)
-- [ICP Infinity Award - Photojournalism](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-photojournalism.html)
-- [Ihei Kimura Award](https://famousphotographers.biblioverse.org/br/premios/ihei-kimura-award.html)
-- [International Landscape Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/international-landscape-photographer-of-the-year.html)
-- [iPhone Photography Awards Grand Prize](https://famousphotographers.biblioverse.org/br/premios/iphone-photography-awards-grand-prize.html)
-- [Ken Domon Award](https://famousphotographers.biblioverse.org/br/premios/ken-domon-award.html)
-- [Landscape Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/landscape-photographer-of-the-year.html)
-- [Leica Oskar Barnack Award](https://famousphotographers.biblioverse.org/br/premios/leica-oskar-barnack-award.html)
-- [Leica Oskar Barnack Newcomer Award](https://famousphotographers.biblioverse.org/br/premios/leica-oskar-barnack-newcomer-award.html)
-- [Lucie Award - Lifetime Achievement](https://famousphotographers.biblioverse.org/br/premios/lucie-award-lifetime-achievement.html)
-- [Magnum member](https://famousphotographers.biblioverse.org/br/premios/magnum-member.html)
-- [Moran Contemporary Photographic Prize](https://famousphotographers.biblioverse.org/br/premios/moran-contemporary-photographic-prize.html)
-- [National Photographic Portrait Prize](https://famousphotographers.biblioverse.org/br/premios/national-photographic-portrait-prize.html)
-- [Ocean Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/ocean-photographer-of-the-year.html)
-- [POYi International Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/poyi-international-photographer-of-the-year.html)
-- [POYi Sports](https://famousphotographers.biblioverse.org/br/premios/poyi-sports.html)
-- [Prêmio Brasil Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-brasil-fotografia.html)
-- [Prêmio Esso de Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-esso-de-fotografia.html)
-- [Prêmio FCW de Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-fcw-de-fotografia.html)
-- [Prêmio Marc Ferrez](https://famousphotographers.biblioverse.org/br/premios/premio-marc-ferrez.html)
-- [Premio Nacional de Fotografía (España)](https://famousphotographers.biblioverse.org/br/premios/premio-nacional-de-fotografia-espana.html)
-- [Prêmio Vladimir Herzog (Fotografia)](https://famousphotographers.biblioverse.org/br/premios/premio-vladimir-herzog-fotografia.html)
-- [Prix Nadar](https://famousphotographers.biblioverse.org/br/premios/prix-nadar.html)
-- [Prix Niépce](https://famousphotographers.biblioverse.org/br/premios/prix-niepce.html)
-- [Prix Pictet](https://famousphotographers.biblioverse.org/br/premios/prix-pictet.html)
-- [Pulitzer Prize for Breaking News Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-breaking-news-photography.html)
-- [Pulitzer Prize for Feature Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-feature-photography.html)
-- [Pulitzer Prize for Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-photography.html)
-- [Pulitzer Prize for Spot News Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-spot-news-photography.html)
-- [Red Bull Illume](https://famousphotographers.biblioverse.org/br/premios/red-bull-illume.html)
-- [Robert Capa Gold Medal](https://famousphotographers.biblioverse.org/br/premios/robert-capa-gold-medal.html)
-- [Sony World Photography Awards Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/sony-world-photography-awards-photographer-of-the-year.html)
-- [Underwater Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/underwater-photographer-of-the-year.html)
-- [Visa d'or Daily Press](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-daily-press.html)
-- [Visa d'or Feature](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-feature.html)
-- [Visa d'or News](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-news.html)
-- [W. Eugene Smith Grant](https://famousphotographers.biblioverse.org/br/premios/w-eugene-smith-grant.html)
-- [Walkley - Press Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/walkley-press-photographer-of-the-year.html)
-- [Wildlife Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/wildlife-photographer-of-the-year.html)
-- [World Press Photo of the Year](https://famousphotographers.biblioverse.org/br/premios/world-press-photo-of-the-year.html)
-- [World Press Photo: Sports](https://famousphotographers.biblioverse.org/br/premios/world-press-photo-sports.html)
-- [World Sports Photography Awards](https://famousphotographers.biblioverse.org/br/premios/world-sports-photography-awards.html)
-- [Fotógrafos famosos: Afeganistão](https://famousphotographers.biblioverse.org/br/paises/afeganistao.html)
-- [Fotógrafos famosos: África do Sul](https://famousphotographers.biblioverse.org/br/paises/africa-do-sul.html)
-- [Fotógrafos famosos: Albânia](https://famousphotographers.biblioverse.org/br/paises/albania.html)
-- [Fotógrafos famosos: Alemanha (501–1000)](https://famousphotographers.biblioverse.org/br/paises/alemanha-2.html)
-- [Fotógrafos famosos: Alemanha (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/alemanha-3.html)
-- [Fotógrafos famosos: Alemanha (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/alemanha-4.html)
-- [Fotógrafos famosos: Alemanha (2001–2500)](https://famousphotographers.biblioverse.org/br/paises/alemanha-5.html)
-- [Fotógrafos famosos: Alemanha (2501–3000)](https://famousphotographers.biblioverse.org/br/paises/alemanha-6.html)
-- [Fotógrafos famosos: Alemanha (3001–3433)](https://famousphotographers.biblioverse.org/br/paises/alemanha-7.html)
-- [Fotógrafos famosos: Alemanha Oriental](https://famousphotographers.biblioverse.org/br/paises/alemanha-oriental.html)
-- [Fotógrafos famosos: Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html)
-- [Fotógrafos famosos: Andorra](https://famousphotographers.biblioverse.org/br/paises/andorra.html)
-- [Fotógrafos famosos: Angola](https://famousphotographers.biblioverse.org/br/paises/angola.html)
-- [Fotógrafos famosos: Antígua e Barbuda](https://famousphotographers.biblioverse.org/br/paises/antigua-e-barbuda.html)
-- [Fotógrafos famosos: Arábia Saudita](https://famousphotographers.biblioverse.org/br/paises/arabia-saudita.html)
-- [Fotógrafos famosos: Argélia](https://famousphotographers.biblioverse.org/br/paises/argelia.html)
-- [Fotógrafos famosos: Argentina](https://famousphotographers.biblioverse.org/br/paises/argentina.html)
-- [Fotógrafos famosos: Armênia](https://famousphotographers.biblioverse.org/br/paises/armenia.html)
-- [Fotógrafos famosos: Austrália (501–529)](https://famousphotographers.biblioverse.org/br/paises/australia-2.html)
-- [Fotógrafos famosos: Austrália](https://famousphotographers.biblioverse.org/br/paises/australia.html)
-- [Fotógrafos famosos: Áustria (501–642)](https://famousphotographers.biblioverse.org/br/paises/austria-2.html)
-- [Fotógrafos famosos: Áustria-Hungria](https://famousphotographers.biblioverse.org/br/paises/austria-hungria.html)
-- [Fotógrafos famosos: Áustria](https://famousphotographers.biblioverse.org/br/paises/austria.html)
-- [Fotógrafos famosos: Azerbaijão](https://famousphotographers.biblioverse.org/br/paises/azerbaijao.html)
-- [Fotógrafos famosos: Bahamas](https://famousphotographers.biblioverse.org/br/paises/bahamas.html)
-- [Fotógrafos famosos: Bangladesh](https://famousphotographers.biblioverse.org/br/paises/bangladesh.html)
-- [Fotógrafos famosos: Barbados](https://famousphotographers.biblioverse.org/br/paises/barbados.html)
-- [Fotógrafos famosos: Barém](https://famousphotographers.biblioverse.org/br/paises/barem.html)
-- [Fotógrafos famosos: Bélgica](https://famousphotographers.biblioverse.org/br/paises/belgica.html)
-- [Fotógrafos famosos: Belize](https://famousphotographers.biblioverse.org/br/paises/belize.html)
-- [Fotógrafos famosos: Benim](https://famousphotographers.biblioverse.org/br/paises/benim.html)
-- [Fotógrafos famosos: Bielorrússia](https://famousphotographers.biblioverse.org/br/paises/bielorrussia.html)
-- [Fotógrafos famosos: Birmânia](https://famousphotographers.biblioverse.org/br/paises/birmania.html)
-- [Fotógrafos famosos: Bolívia](https://famousphotographers.biblioverse.org/br/paises/bolivia.html)
-- [Fotógrafos famosos: Bósnia e Herzegovina](https://famousphotographers.biblioverse.org/br/paises/bosnia-e-herzegovina.html)
-- [Fotógrafos famosos: Botswana](https://famousphotographers.biblioverse.org/br/paises/botswana.html)
-- [Fotógrafos famosos: Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html)
-- [Fotógrafos famosos: Brunei](https://famousphotographers.biblioverse.org/br/paises/brunei.html)
-- [Fotógrafos famosos: Bulgária](https://famousphotographers.biblioverse.org/br/paises/bulgaria.html)
-- [Fotógrafos famosos: Burquina Fasso](https://famousphotographers.biblioverse.org/br/paises/burquina-fasso.html)
-- [Fotógrafos famosos: Burundi](https://famousphotographers.biblioverse.org/br/paises/burundi.html)
-- [Fotógrafos famosos: Butão](https://famousphotographers.biblioverse.org/br/paises/butao.html)
-- [Fotógrafos famosos: Cabo Verde](https://famousphotographers.biblioverse.org/br/paises/cabo-verde.html)
-- [Fotógrafos famosos: Camarões](https://famousphotographers.biblioverse.org/br/paises/camaroes.html)
-- [Fotógrafos famosos: Camboja](https://famousphotographers.biblioverse.org/br/paises/camboja.html)
-- [Fotógrafos famosos: Canadá (501–710)](https://famousphotographers.biblioverse.org/br/paises/canada-2.html)
-- [Fotógrafos famosos: Canadá](https://famousphotographers.biblioverse.org/br/paises/canada.html)
-- [Fotógrafos famosos: Catar](https://famousphotographers.biblioverse.org/br/paises/catar.html)
-- [Fotógrafos famosos: Cazaquistão](https://famousphotographers.biblioverse.org/br/paises/cazaquistao.html)
-- [Fotógrafos famosos: Chade](https://famousphotographers.biblioverse.org/br/paises/chade.html)
-- [Fotógrafos famosos: Chile](https://famousphotographers.biblioverse.org/br/paises/chile.html)
-- [Fotógrafos famosos: China](https://famousphotographers.biblioverse.org/br/paises/china.html)
-- [Fotógrafos famosos: Chipre](https://famousphotographers.biblioverse.org/br/paises/chipre.html)
-- [Fotógrafos famosos: Colômbia](https://famousphotographers.biblioverse.org/br/paises/colombia.html)
-- [Fotógrafos famosos: Comores](https://famousphotographers.biblioverse.org/br/paises/comores.html)
-- [Fotógrafos famosos: Coreia do Norte](https://famousphotographers.biblioverse.org/br/paises/coreia-do-norte.html)
-- [Fotógrafos famosos: Coreia do Sul](https://famousphotographers.biblioverse.org/br/paises/coreia-do-sul.html)
-- [Fotógrafos famosos: Costa do Marfim](https://famousphotographers.biblioverse.org/br/paises/costa-do-marfim.html)
-- [Fotógrafos famosos: Costa Rica](https://famousphotographers.biblioverse.org/br/paises/costa-rica.html)
-- [Fotógrafos famosos: Croácia](https://famousphotographers.biblioverse.org/br/paises/croacia.html)
-- [Fotógrafos famosos: Cuba](https://famousphotographers.biblioverse.org/br/paises/cuba.html)
-- [Fotógrafos famosos: Dinamarca](https://famousphotographers.biblioverse.org/br/paises/dinamarca.html)
-- [Fotógrafos famosos: Djibuti](https://famousphotographers.biblioverse.org/br/paises/djibuti.html)
-- [Fotógrafos famosos: Dominica](https://famousphotographers.biblioverse.org/br/paises/dominica.html)
-- [Fotógrafos famosos: Domínio da Índia](https://famousphotographers.biblioverse.org/br/paises/dominio-da-india.html)
-- [Fotógrafos famosos: Egito](https://famousphotographers.biblioverse.org/br/paises/egito.html)
-- [Fotógrafos famosos: El Salvador](https://famousphotographers.biblioverse.org/br/paises/el-salvador.html)
-- [Fotógrafos famosos: Emirados Árabes Unidos](https://famousphotographers.biblioverse.org/br/paises/emirados-arabes-unidos.html)
-- [Fotógrafos famosos: Equador](https://famousphotographers.biblioverse.org/br/paises/equador.html)
-- [Fotógrafos famosos: Eritreia](https://famousphotographers.biblioverse.org/br/paises/eritreia.html)
-- [Fotógrafos famosos: Eslováquia](https://famousphotographers.biblioverse.org/br/paises/eslovaquia.html)
-- [Fotógrafos famosos: Eslovênia](https://famousphotographers.biblioverse.org/br/paises/eslovenia.html)
-- [Fotógrafos famosos: Espanha (501–1000)](https://famousphotographers.biblioverse.org/br/paises/espanha-2.html)
-- [Fotógrafos famosos: Espanha (1001–1289)](https://famousphotographers.biblioverse.org/br/paises/espanha-3.html)
-- [Fotógrafos famosos: Espanha](https://famousphotographers.biblioverse.org/br/paises/espanha.html)
-- [Fotógrafos famosos: Essuatíni](https://famousphotographers.biblioverse.org/br/paises/essuatini.html)
-- [Fotógrafos famosos: Estado da Palestina](https://famousphotographers.biblioverse.org/br/paises/estado-da-palestina.html)
-- [Fotógrafos famosos: Estados Unidos (4501–5000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-10.html)
-- [Fotógrafos famosos: Estados Unidos (5001–5387)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-11.html)
-- [Fotógrafos famosos: Estados Unidos (501–1000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-2.html)
-- [Fotógrafos famosos: Estados Unidos (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-3.html)
-- [Fotógrafos famosos: Estados Unidos (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-4.html)
-- [Fotógrafos famosos: Estados Unidos (2001–2500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-5.html)
-- [Fotógrafos famosos: Estados Unidos (2501–3000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-6.html)
-- [Fotógrafos famosos: Estados Unidos (3001–3500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-7.html)
-- [Fotógrafos famosos: Estados Unidos (3501–4000)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-8.html)
-- [Fotógrafos famosos: Estados Unidos (4001–4500)](https://famousphotographers.biblioverse.org/br/paises/estados-unidos-9.html)
-- [Fotógrafos famosos: Estados Unidos](https://famousphotographers.biblioverse.org/br/paises/estados-unidos.html)
-- [Fotógrafos famosos: Estônia](https://famousphotographers.biblioverse.org/br/paises/estonia.html)
-- [Fotógrafos famosos: Etiópia](https://famousphotographers.biblioverse.org/br/paises/etiopia.html)
-- [Fotógrafos famosos: Fiji](https://famousphotographers.biblioverse.org/br/paises/fiji.html)
-- [Fotógrafos famosos: Filipinas](https://famousphotographers.biblioverse.org/br/paises/filipinas.html)
-- [Fotógrafos famosos: Finlândia (501–588)](https://famousphotographers.biblioverse.org/br/paises/finlandia-2.html)
-- [Fotógrafos famosos: Finlândia](https://famousphotographers.biblioverse.org/br/paises/finlandia.html)
-- [Fotógrafos famosos: França (501–1000)](https://famousphotographers.biblioverse.org/br/paises/franca-2.html)
-- [Fotógrafos famosos: França (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/franca-3.html)
-- [Fotógrafos famosos: França (1501–2000)](https://famousphotographers.biblioverse.org/br/paises/franca-4.html)
-- [Fotógrafos famosos: França (2001–2426)](https://famousphotographers.biblioverse.org/br/paises/franca-5.html)
-- [Fotógrafos famosos: França](https://famousphotographers.biblioverse.org/br/paises/franca.html)
-- [Fotógrafos famosos: Gabão](https://famousphotographers.biblioverse.org/br/paises/gabao.html)
-- [Fotógrafos famosos: Gâmbia](https://famousphotographers.biblioverse.org/br/paises/gambia.html)
-- [Fotógrafos famosos: Gana](https://famousphotographers.biblioverse.org/br/paises/gana.html)
-- [Fotógrafos famosos: Geórgia](https://famousphotographers.biblioverse.org/br/paises/georgia.html)
-- [Fotógrafos famosos: Granada](https://famousphotographers.biblioverse.org/br/paises/granada.html)
-- [Fotógrafos famosos: Grão-Ducado da Finlândia](https://famousphotographers.biblioverse.org/br/paises/grao-ducado-da-finlandia.html)
-- [Fotógrafos famosos: Grécia](https://famousphotographers.biblioverse.org/br/paises/grecia.html)
-- [Fotógrafos famosos: Guatemala](https://famousphotographers.biblioverse.org/br/paises/guatemala.html)
-- [Fotógrafos famosos: Guiana](https://famousphotographers.biblioverse.org/br/paises/guiana.html)
-- [Fotógrafos famosos: Guiné-Bissau](https://famousphotographers.biblioverse.org/br/paises/guine-bissau.html)
-- [Fotógrafos famosos: Guiné Equatorial](https://famousphotographers.biblioverse.org/br/paises/guine-equatorial.html)
-- [Fotógrafos famosos: Guiné](https://famousphotographers.biblioverse.org/br/paises/guine.html)
-- [Fotógrafos famosos: Haiti](https://famousphotographers.biblioverse.org/br/paises/haiti.html)
-- [Fotógrafos famosos: Honduras](https://famousphotographers.biblioverse.org/br/paises/honduras.html)
-- [Fotógrafos famosos: Hong Kong](https://famousphotographers.biblioverse.org/br/paises/hong-kong.html)
-- [Fotógrafos famosos: Hungria (501–521)](https://famousphotographers.biblioverse.org/br/paises/hungria-2.html)
-- [Fotógrafos famosos: Hungria](https://famousphotographers.biblioverse.org/br/paises/hungria.html)
-- [Fotógrafos famosos: Iêmen](https://famousphotographers.biblioverse.org/br/paises/iemen.html)
-- [Fotógrafos famosos: Ilhas Marshall](https://famousphotographers.biblioverse.org/br/paises/ilhas-marshall.html)
-- [Fotógrafos famosos: Ilhas Salomão](https://famousphotographers.biblioverse.org/br/paises/ilhas-salomao.html)
-- [Fotógrafos famosos: Império Otomano](https://famousphotographers.biblioverse.org/br/paises/imperio-otomano.html)
-- [Fotógrafos famosos: Índia](https://famousphotographers.biblioverse.org/br/paises/india.html)
-- [Fotógrafos famosos: Indonésia](https://famousphotographers.biblioverse.org/br/paises/indonesia.html)
-- [Fotógrafos famosos: Irã](https://famousphotographers.biblioverse.org/br/paises/ira.html)
-- [Fotógrafos famosos: Iraque](https://famousphotographers.biblioverse.org/br/paises/iraque.html)
-- [Fotógrafos famosos: Irlanda](https://famousphotographers.biblioverse.org/br/paises/irlanda.html)
-- [Fotógrafos famosos: Islândia](https://famousphotographers.biblioverse.org/br/paises/islandia.html)
-- [Fotógrafos famosos: Israel](https://famousphotographers.biblioverse.org/br/paises/israel.html)
-- [Fotógrafos famosos: Itália (501–1000)](https://famousphotographers.biblioverse.org/br/paises/italia-2.html)
-- [Fotógrafos famosos: Itália (1001–1024)](https://famousphotographers.biblioverse.org/br/paises/italia-3.html)
-- [Fotógrafos famosos: Itália](https://famousphotographers.biblioverse.org/br/paises/italia.html)
-- [Fotógrafos famosos: Jamaica](https://famousphotographers.biblioverse.org/br/paises/jamaica.html)
-- [Fotógrafos famosos: Japão (501–1000)](https://famousphotographers.biblioverse.org/br/paises/japao-2.html)
-- [Fotógrafos famosos: Japão (1001–1481)](https://famousphotographers.biblioverse.org/br/paises/japao-3.html)
-- [Fotógrafos famosos: Japão](https://famousphotographers.biblioverse.org/br/paises/japao.html)
-- [Fotógrafos famosos: Jordânia](https://famousphotographers.biblioverse.org/br/paises/jordania.html)
-- [Fotógrafos famosos: Kuwait](https://famousphotographers.biblioverse.org/br/paises/kuwait.html)
-- [Fotógrafos famosos: Laos](https://famousphotographers.biblioverse.org/br/paises/laos.html)
-- [Fotógrafos famosos: Lesoto](https://famousphotographers.biblioverse.org/br/paises/lesoto.html)
-- [Fotógrafos famosos: Letônia](https://famousphotographers.biblioverse.org/br/paises/letonia.html)
-- [Fotógrafos famosos: Líbano](https://famousphotographers.biblioverse.org/br/paises/libano.html)
-- [Fotógrafos famosos: Libéria](https://famousphotographers.biblioverse.org/br/paises/liberia.html)
-- [Fotógrafos famosos: Líbia](https://famousphotographers.biblioverse.org/br/paises/libia.html)
-- [Fotógrafos famosos: Liechtenstein](https://famousphotographers.biblioverse.org/br/paises/liechtenstein.html)
-- [Fotógrafos famosos: Lituânia](https://famousphotographers.biblioverse.org/br/paises/lituania.html)
-- [Fotógrafos famosos: Luxemburgo](https://famousphotographers.biblioverse.org/br/paises/luxemburgo.html)
-- [Fotógrafos famosos: Macedônia do Norte](https://famousphotographers.biblioverse.org/br/paises/macedonia-do-norte.html)
-- [Fotógrafos famosos: Madagascar](https://famousphotographers.biblioverse.org/br/paises/madagascar.html)
-- [Fotógrafos famosos: Malásia](https://famousphotographers.biblioverse.org/br/paises/malasia.html)
-- [Fotógrafos famosos: Malawi](https://famousphotographers.biblioverse.org/br/paises/malawi.html)
-- [Fotógrafos famosos: Maldivas](https://famousphotographers.biblioverse.org/br/paises/maldivas.html)
-- [Fotógrafos famosos: Mali](https://famousphotographers.biblioverse.org/br/paises/mali.html)
-- [Fotógrafos famosos: Malta](https://famousphotographers.biblioverse.org/br/paises/malta.html)
-- [Fotógrafos famosos: Mandato Britânico da Palestina](https://famousphotographers.biblioverse.org/br/paises/mandato-britanico-da-palestina.html)
-- [Fotógrafos famosos: Marrocos](https://famousphotographers.biblioverse.org/br/paises/marrocos.html)
-- [Fotógrafos famosos: Maurício](https://famousphotographers.biblioverse.org/br/paises/mauricio.html)
-- [Fotógrafos famosos: Mauritânia](https://famousphotographers.biblioverse.org/br/paises/mauritania.html)
-- [Fotógrafos famosos: México](https://famousphotographers.biblioverse.org/br/paises/mexico.html)
-- [Fotógrafos famosos: Moçambique](https://famousphotographers.biblioverse.org/br/paises/mocambique.html)
-- [Fotógrafos famosos: Moldávia](https://famousphotographers.biblioverse.org/br/paises/moldavia.html)
-- [Fotógrafos famosos: Mônaco](https://famousphotographers.biblioverse.org/br/paises/monaco.html)
-- [Fotógrafos famosos: Mongólia](https://famousphotographers.biblioverse.org/br/paises/mongolia.html)
-- [Fotógrafos famosos: Montenegro](https://famousphotographers.biblioverse.org/br/paises/montenegro.html)
-- [Fotógrafos famosos: Namíbia](https://famousphotographers.biblioverse.org/br/paises/namibia.html)
-- [Fotógrafos famosos: Nepal](https://famousphotographers.biblioverse.org/br/paises/nepal.html)
-- [Fotógrafos famosos: Nicarágua](https://famousphotographers.biblioverse.org/br/paises/nicaragua.html)
-- [Fotógrafos famosos: Níger](https://famousphotographers.biblioverse.org/br/paises/niger.html)
-- [Fotógrafos famosos: Nigéria](https://famousphotographers.biblioverse.org/br/paises/nigeria.html)
-- [Fotógrafos famosos: Noruega (501–530)](https://famousphotographers.biblioverse.org/br/paises/noruega-2.html)
-- [Fotógrafos famosos: Noruega](https://famousphotographers.biblioverse.org/br/paises/noruega.html)
-- [Fotógrafos famosos: Nova Zelândia](https://famousphotographers.biblioverse.org/br/paises/nova-zelandia.html)
-- [Fotógrafos famosos: Omã](https://famousphotographers.biblioverse.org/br/paises/oma.html)
-- [Fotógrafos famosos: Os Reinos e Terras Representados no Conselho Imperial](https://famousphotographers.biblioverse.org/br/paises/os-reinos-e-terras-representados-no-conselho-imperial.html)
-- [Fotógrafos famosos: Países Baixos (501–1000)](https://famousphotographers.biblioverse.org/br/paises/paises-baixos-2.html)
-- [Fotógrafos famosos: Países Baixos (1001–1092)](https://famousphotographers.biblioverse.org/br/paises/paises-baixos-3.html)
-- [Fotógrafos famosos: Países Baixos](https://famousphotographers.biblioverse.org/br/paises/paises-baixos.html)
-- [Fotógrafos famosos: Palau](https://famousphotographers.biblioverse.org/br/paises/palau.html)
-- [Fotógrafos famosos: Panamá](https://famousphotographers.biblioverse.org/br/paises/panama.html)
-- [Fotógrafos famosos: Papua-Nova Guiné](https://famousphotographers.biblioverse.org/br/paises/papua-nova-guine.html)
-- [Fotógrafos famosos: Paquistão](https://famousphotographers.biblioverse.org/br/paises/paquistao.html)
-- [Fotógrafos famosos: Paraguai](https://famousphotographers.biblioverse.org/br/paises/paraguai.html)
-- [Fotógrafos famosos: Peru](https://famousphotographers.biblioverse.org/br/paises/peru.html)
-- [Fotógrafos famosos: Polônia (501–935)](https://famousphotographers.biblioverse.org/br/paises/polonia-2.html)
-- [Fotógrafos famosos: Polônia](https://famousphotographers.biblioverse.org/br/paises/polonia.html)
-- [Fotógrafos famosos: Portugal](https://famousphotographers.biblioverse.org/br/paises/portugal.html)
-- [Fotógrafos famosos: Quênia](https://famousphotographers.biblioverse.org/br/paises/quenia.html)
-- [Fotógrafos famosos: Quirguistão](https://famousphotographers.biblioverse.org/br/paises/quirguistao.html)
-- [Fotógrafos famosos: Raj Britânico](https://famousphotographers.biblioverse.org/br/paises/raj-britanico.html)
-- [Fotógrafos famosos: Reino da Hungria](https://famousphotographers.biblioverse.org/br/paises/reino-da-hungria.html)
-- [Fotógrafos famosos: Reino da Iugoslávia](https://famousphotographers.biblioverse.org/br/paises/reino-da-iugoslavia.html)
-- [Fotógrafos famosos: Reino da Prússia](https://famousphotographers.biblioverse.org/br/paises/reino-da-prussia.html)
-- [Fotógrafos famosos: Reino de Portugal](https://famousphotographers.biblioverse.org/br/paises/reino-de-portugal.html)
-- [Fotógrafos famosos: Reino de Württemberg](https://famousphotographers.biblioverse.org/br/paises/reino-de-wurttemberg.html)
-- [Fotógrafos famosos: Reino dos Sérvios, Croatas e Eslovenos](https://famousphotographers.biblioverse.org/br/paises/reino-dos-servios-croatas-e-eslovenos.html)
-- [Fotógrafos famosos: Reino Unido (501–1000)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-2.html)
-- [Fotógrafos famosos: Reino Unido (1001–1500)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-3.html)
-- [Fotógrafos famosos: Reino Unido (1501–1717)](https://famousphotographers.biblioverse.org/br/paises/reino-unido-4.html)
-- [Fotógrafos famosos: Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html)
-- [Fotógrafos famosos: República Centro-Africana](https://famousphotographers.biblioverse.org/br/paises/republica-centro-africana.html)
-- [Fotógrafos famosos: República Democrática do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-democratica-do-congo.html)
-- [Fotógrafos famosos: República do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-do-congo.html)
-- [Fotógrafos famosos: República Dominicana](https://famousphotographers.biblioverse.org/br/paises/republica-dominicana.html)
-- [Fotógrafos famosos: República Socialista Federativa da Iugoslávia](https://famousphotographers.biblioverse.org/br/paises/republica-socialista-federativa-da-iugoslavia.html)
-- [Fotógrafos famosos: República Tcheca (501–821)](https://famousphotographers.biblioverse.org/br/paises/republica-tcheca-2.html)
-- [Fotógrafos famosos: República Tcheca](https://famousphotographers.biblioverse.org/br/paises/republica-tcheca.html)
-- [Fotógrafos famosos: Romênia](https://famousphotographers.biblioverse.org/br/paises/romenia.html)
-- [Fotógrafos famosos: Ruanda](https://famousphotographers.biblioverse.org/br/paises/ruanda.html)
-- [Fotógrafos famosos: Rússia (501–1000)](https://famousphotographers.biblioverse.org/br/paises/russia-2.html)
-- [Fotógrafos famosos: Rússia (1001–1023)](https://famousphotographers.biblioverse.org/br/paises/russia-3.html)
-- [Fotógrafos famosos: Rússia bolchevique](https://famousphotographers.biblioverse.org/br/paises/russia-bolchevique.html)
-- [Fotógrafos famosos: Rússia](https://famousphotographers.biblioverse.org/br/paises/russia.html)
-- [Fotógrafos famosos: Samoa](https://famousphotographers.biblioverse.org/br/paises/samoa.html)
-- [Fotógrafos famosos: San Marino](https://famousphotographers.biblioverse.org/br/paises/san-marino.html)
-- [Fotógrafos famosos: Santa Lúcia](https://famousphotographers.biblioverse.org/br/paises/santa-lucia.html)
-- [Fotógrafos famosos: São Cristóvão e Névis](https://famousphotographers.biblioverse.org/br/paises/sao-cristovao-e-nevis.html)
-- [Fotógrafos famosos: São Tomé e Príncipe](https://famousphotographers.biblioverse.org/br/paises/sao-tome-e-principe.html)
-- [Fotógrafos famosos: São Vicente e Granadinas](https://famousphotographers.biblioverse.org/br/paises/sao-vicente-e-granadinas.html)
-- [Fotógrafos famosos: Seicheles](https://famousphotographers.biblioverse.org/br/paises/seicheles.html)
-- [Fotógrafos famosos: Senegal](https://famousphotographers.biblioverse.org/br/paises/senegal.html)
-- [Fotógrafos famosos: Serra Leoa](https://famousphotographers.biblioverse.org/br/paises/serra-leoa.html)
-- [Fotógrafos famosos: Sérvia](https://famousphotographers.biblioverse.org/br/paises/servia.html)
-- [Fotógrafos famosos: Singapura](https://famousphotographers.biblioverse.org/br/paises/singapura.html)
-- [Fotógrafos famosos: Síria](https://famousphotographers.biblioverse.org/br/paises/siria.html)
-- [Fotógrafos famosos: Somália](https://famousphotographers.biblioverse.org/br/paises/somalia.html)
-- [Fotógrafos famosos: Sri Lanka](https://famousphotographers.biblioverse.org/br/paises/sri-lanka.html)
-- [Fotógrafos famosos: Sudão do Sul](https://famousphotographers.biblioverse.org/br/paises/sudao-do-sul.html)
-- [Fotógrafos famosos: Sudão](https://famousphotographers.biblioverse.org/br/paises/sudao.html)
-- [Fotógrafos famosos: Suécia (501–900)](https://famousphotographers.biblioverse.org/br/paises/suecia-2.html)
-- [Fotógrafos famosos: Suécia](https://famousphotographers.biblioverse.org/br/paises/suecia.html)
-- [Fotógrafos famosos: Suíça (501–735)](https://famousphotographers.biblioverse.org/br/paises/suica-2.html)
-- [Fotógrafos famosos: Suíça](https://famousphotographers.biblioverse.org/br/paises/suica.html)
-- [Fotógrafos famosos: Suriname](https://famousphotographers.biblioverse.org/br/paises/suriname.html)
-- [Fotógrafos famosos: Tailândia](https://famousphotographers.biblioverse.org/br/paises/tailandia.html)
-- [Fotógrafos famosos: Taiwan](https://famousphotographers.biblioverse.org/br/paises/taiwan.html)
-- [Fotógrafos famosos: Tajiquistão](https://famousphotographers.biblioverse.org/br/paises/tajiquistao.html)
-- [Fotógrafos famosos: Tanzânia](https://famousphotographers.biblioverse.org/br/paises/tanzania.html)
-- [Fotógrafos famosos: Timor-Leste](https://famousphotographers.biblioverse.org/br/paises/timor-leste.html)
-- [Fotógrafos famosos: Togo](https://famousphotographers.biblioverse.org/br/paises/togo.html)
-- [Fotógrafos famosos: Tonga](https://famousphotographers.biblioverse.org/br/paises/tonga.html)
-- [Fotógrafos famosos: Trindade e Tobago](https://famousphotographers.biblioverse.org/br/paises/trindade-e-tobago.html)
-- [Fotógrafos famosos: Tunísia](https://famousphotographers.biblioverse.org/br/paises/tunisia.html)
-- [Fotógrafos famosos: Turcomenistão](https://famousphotographers.biblioverse.org/br/paises/turcomenistao.html)
-- [Fotógrafos famosos: Turquia](https://famousphotographers.biblioverse.org/br/paises/turquia.html)
-- [Fotógrafos famosos: Ucrânia](https://famousphotographers.biblioverse.org/br/paises/ucrania.html)
-- [Fotógrafos famosos: Uganda](https://famousphotographers.biblioverse.org/br/paises/uganda.html)
-- [Fotógrafos famosos: Uruguai](https://famousphotographers.biblioverse.org/br/paises/uruguai.html)
-- [Fotógrafos famosos: Uzbequistão](https://famousphotographers.biblioverse.org/br/paises/uzbequistao.html)
-- [Fotógrafos famosos: Vanuatu](https://famousphotographers.biblioverse.org/br/paises/vanuatu.html)
-- [Fotógrafos famosos: Venezuela](https://famousphotographers.biblioverse.org/br/paises/venezuela.html)
-- [Fotógrafos famosos: Vietnã](https://famousphotographers.biblioverse.org/br/paises/vietna.html)
-- [Fotógrafos famosos: Zâmbia](https://famousphotographers.biblioverse.org/br/paises/zambia.html)
-- [Fotógrafos famosos: Zimbábue](https://famousphotographers.biblioverse.org/br/paises/zimbabue.html)
+- Quem são os fotógrafos mais famosos? Pelo número de idiomas com artigo na Wikipédia, contado em 28 de dezembro de 2026, e deixando de fora quem leva asterisco, os primeiros são Louis Daguerre, John Herschel, Abbas Kiarostami.
+- Como o ranking é feito? A ordem segue o número de idiomas com artigo na Wikipédia sobre a pessoa. Mede fama, não qualidade. Nas listas de plataforma, o número de seguidores informado pela fonte vem antes.
+- O que quer dizer o asterisco? A pessoa não é conhecida em primeiro lugar pela fotografia.
+- Que gêneros têm ranking próprio? Retrato, Fotojornalismo, Documental, Paisagem, Moda, Rua, Natureza e vida selvagem, Artística e conceitual, Arquitetura, Publicidade, Nu e boudoir, Guerra, Casamento, Esportes, Viagem, Música e shows, Subaquática, Aérea e drone, Macro, Astrofotografia, Preto e branco, Fotografia analógica.
+
+## Rankings gerais e listas especiais
+
+- [Ranking geral](https://famousphotographers.biblioverse.org/br/fotografos.html): 30455 nomes. Primeiros: Stanley Kubrick, Leni Riefenstahl, Eva Braun, Louis Daguerre, John Herschel, Abbas Kiarostami, Félix Nadar, George Eastman, Man Ray, Ansel Adams.
+- [Fotógrafas](https://famousphotographers.biblioverse.org/br/listas/mulheres.html): 6402 nomes. Primeiros: Leni Riefenstahl, Eva Braun, Agnès Varda, Dorothea Lange, Annie Leibovitz, Lee Miller, Anna Atkins, Cindy Sherman, Julia Margaret Cameron, Vivian Maier.
+- [Fotógrafos nascidos antes de 1880](https://famousphotographers.biblioverse.org/br/listas/seculo-19.html): 4368 nomes. Primeiros: Louis Daguerre, John Herschel, Félix Nadar, George Eastman, Constantin Brâncuși, Serguéi Mijáilovich Prokudin-Gorskii, Edward Barnard, Max Wolf, Eadweard Muybridge, Alfred Stieglitz.
+- [Fotógrafos premiados](https://famousphotographers.biblioverse.org/br/listas/premiados.html): 810 nomes. Primeiros: Ansel Adams, Henri Cartier-Bresson, David Hockney, Ai Weiwei, Robert Capa, Kevin Carter, Annie Leibovitz, Robert Doisneau, Anselm Kiefer, Sebastião Salgado.
+- [Fotógrafos negros](https://famousphotographers.biblioverse.org/br/listas/negros.html): 535 nomes. Primeiros: Gordon Parks, Zanele Muholi, Taiye Selasi, Malick Sidibé, Andrés Serrano, Teju Cole, Yinka Shonibare, Peter Magubane, Aisha Augie-Kuta, Lorna Simpson.
+- [Fotógrafos mortos em serviço](https://famousphotographers.biblioverse.org/br/listas/mortos-em-servico.html): 266 nomes. Primeiros: Robert Capa, Gerda Taro, David Seymour, Tim Hetherington, Anja Niedringhaus, Danish Siddiqui, Brent Renaud, Fernando Pereira, Maks Levin, Kenji Nagai.
+
+## Gêneros
+
+- [Retrato](https://famousphotographers.biblioverse.org/br/generos/portrait.html): 940 nomes. Primeiros: Félix Nadar, Augusto De Luca, Robert Capa, Dorothea Lange, Annie Leibovitz, Alfred Stieglitz, Alexander Rodchenko, Cindy Sherman, Julia Margaret Cameron, Diane Arbus.
+- [Fotojornalismo](https://famousphotographers.biblioverse.org/br/generos/photojournalism.html): 772 nomes. Primeiros: Henri Cartier-Bresson, Robert Capa, Kevin Carter, Lee Miller, Sebastião Salgado, Gerda Taro, Gordon Parks, Margaret Bourke-White, Mathew Brady, Steve McCurry.
+- [Documental](https://famousphotographers.biblioverse.org/br/generos/documentary.html): 715 nomes. Primeiros: Stanley Kubrick, Leni Riefenstahl, Agnès Varda, Henri Cartier-Bresson, Dorothea Lange, Sebastião Salgado, Diane Arbus, Nan Goldin, Antony Armstrong-Jones, Gordon Parks.
+- [Paisagem](https://famousphotographers.biblioverse.org/br/generos/landscape.html): 581 nomes. Primeiros: Ansel Adams, Alfred Stieglitz, Sebastião Salgado, Andreas Gursky, Jeff Wall, Edward Weston, Sally Mann, Hiroshi Sugimoto, Arthur W. Dow, Don McCullin.
+- [Moda](https://famousphotographers.biblioverse.org/br/generos/fashion.html): 522 nomes. Primeiros: Annie Leibovitz, Lee Miller, Cole Sprouse, Helmut Newton, Richard Avedon, Cecil Beaton, Oliviero Toscani, Irving Penn, William Klein, Terry Richardson.
+- [Rua](https://famousphotographers.biblioverse.org/br/generos/street.html): 645 nomes. Primeiros: Henri Cartier-Bresson, Robert Doisneau, Vivian Maier, Diane Arbus, Paul Strand, Berenice Abbott, André Kertész, Robert Frank, Brassaï, Eugène Atget.
+- [Natureza e vida selvagem](https://famousphotographers.biblioverse.org/br/generos/wildlife-nature.html): 642 nomes. Primeiros: Sebastião Salgado, Yann Arthus-Bertrand, Vittorio Sella, Peter Hill Beard, Jimmy Chin, Rathika Ramasamy, Michio Hoshino, Peter Hujar, Nick Brandt, Paul Nicklen.
+- [Artística e conceitual](https://famousphotographers.biblioverse.org/br/generos/fine-art.html): 709 nomes. Primeiros: Man Ray, Ansel Adams, Ai Weiwei, Jason Lee, El Lissitzky, Lee Miller, Alfred Stieglitz, Cindy Sherman, Julia Margaret Cameron, Dora Maar.
+- [Arquitetura](https://famousphotographers.biblioverse.org/br/generos/architecture.html): 500 nomes. Primeiros: Berenice Abbott, Edward Ruscha, Roger Fenton, Walker Evans, Lucia Moholy, Paolo Monti, Candida Höfer, David Goldblatt, Francis Frith, Robert Adams.
+- [Publicidade](https://famousphotographers.biblioverse.org/br/generos/advertising.html): 593 nomes. Primeiros: Richard Avedon, Oliviero Toscani, David LaChapelle, Elliott Erwitt, Mary Ellen Mark, Erwin Olaf Springveld, Lothar Wolleh, František Provazník, Jean-Baptiste Mondino, Herbert Matter.
+- [Nu e boudoir](https://famousphotographers.biblioverse.org/br/generos/nude.html): 1248 nomes. Primeiros: Man Ray, Alfred Stieglitz, Helmut Newton, Nan Goldin, Robert Mapplethorpe, Edward Weston, Chuck Close, André Kertész, Brassaï, Spencer Tunick.
+- [Guerra](https://famousphotographers.biblioverse.org/br/generos/war.html): 308 nomes. Primeiros: Robert Capa, Kevin Carter, Lee Miller, Gerda Taro, Margaret Bourke-White, Cecil Beaton, Mathew Brady, Steve McCurry, Roger Fenton, Joe Rosenthal.
+- [Casamento](https://famousphotographers.biblioverse.org/br/generos/wedding.html): 1088 nomes. Primeiros: Denis Reggie, Monte Zucker, Dejan Nikolić, Elisabetta Rosso, Eugénio Silva, Guilherme Santos, Hana Connor, Jana Williams, Jose Villa, Симеон Колев.
+- [Esportes](https://famousphotographers.biblioverse.org/br/generos/sports.html): 336 nomes. Primeiros: Eadweard Muybridge, Stanislav Tereba, Atiba Jefferson, Ernst Kohlrausch, Deanne Fitzmaurice, Eamonn McCabe, Neil Leifer, Walter Iooss Jr., Tomasz Gudzowaty, Aaron Chang.
+- [Viagem](https://famousphotographers.biblioverse.org/br/generos/travel.html): 463 nomes. Primeiros: Sebastião Salgado, Isabella Bird, Margaret Bourke-White, Steve McCurry, Annemarie Schwarzenbach, Sophia Jablonska, Frank Hurley, Claude-Joseph-Désiré Charnay, Ella Maillart, Alex Webb.
+- [Música e shows](https://famousphotographers.biblioverse.org/br/generos/music.html): 471 nomes. Primeiros: Anton Corbijn, William P. Gottlieb, Jerry Schatzberg, Peter Christopherson, Mick Rock, Stéphane Sednaoui, Nick Zinner, Gjon Mili, Jim Marshall, Art Kane.
+- [Subaquática](https://famousphotographers.biblioverse.org/br/generos/underwater.html): 331 nomes. Primeiros: Leni Riefenstahl, Eduardo Admetlla, Werner Braun, David Doubilet, John Ernest Williamson, Luis Marden, Bob Halstead, Michael Howard, Michel Roggo, Serge De Sazo.
+- [Aérea e drone](https://famousphotographers.biblioverse.org/br/generos/aerial.html): 333 nomes. Primeiros: Félix Nadar, Yann Arthus-Bertrand, Arthur Batut, Bradford Washburn, Walter Mittelholzer, Chi Po-lin, Eduard Spelterini, James Wallace Black, George R. Lawrence, Alex MacLean.
+- [Macro](https://famousphotographers.biblioverse.org/br/generos/macro.html): 323 nomes. Primeiros: Lennart Nilsson, Harold Eugene Edgerton, Fritz Goro, Emili Godes, Frank Deschandol, Harold Davis, Helene Schmitz, Piotr Naskrecki, 大口 勝弘, Adam Gor.
+- [Astrofotografia](https://famousphotographers.biblioverse.org/br/generos/astrophotography.html): 321 nomes. Primeiros: Edward Barnard, Max Wolf, William de Wiveleslie Abney, Joseph Rheden, Adolf Miethe, Lewis M. Rutherford, John Adams Whipple, Petr Horálek, Akira Fujii, David Malin.
+- [Preto e branco](https://famousphotographers.biblioverse.org/br/generos/black-and-white.html): 287 nomes. Primeiros: Ansel Adams, Henri Cartier-Bresson, Robert Capa, Dorothea Lange, Sebastião Salgado, Yousuf Karsh, Edward Weston, Josef Koudelka, Elliott Erwitt, Fan Ho.
+- [Fotografia analógica](https://famousphotographers.biblioverse.org/br/generos/analog.html): 326 nomes. Primeiros: Larry Clark, Alec Soth, Ryan McGinley, George Hurrell, Taryn Simon, Raymond Cauchetier, Todd Hido, Bob Willoughby, Henrik Purienne, Kevin Meredith.
+
+## Plataformas
+
+- [Instagram](https://famousphotographers.biblioverse.org/br/redes/instagram.html): Primeiros: Brandon Stanton, Jordi Koalitic, Christopher Ward, Brandon Woelfel, David Suh, Kat Irlin, Everton Luiz da Rosa, TY Bello, Manfred Baumann, Nirav Patel.
+- [Flickr](https://famousphotographers.biblioverse.org/br/redes/flickr.html): Primeiros: Lou Noble, Alex Benetel, David Uzochukwu, Alexis Mire, Karrah Kobus, Elizabeth Gadd, Kelly Webster, Tessa Mayer, Maryclaire Roman, Jessie Roth.
+- [500px](https://famousphotographers.biblioverse.org/br/redes/500px.html): Primeiros: Taya Iv, Elena Shumilova, Jovana Rikalo, Sarawut Intarob, Maja Topcagic, Dariane Sanche, Amanda Carlson, Daniil Kontorovich, Jean-Baptiste Fort, Sara K Byrne.
+- [Behance](https://famousphotographers.biblioverse.org/br/redes/behance.html): Primeiros: Ana Dias, Julia Nimke, Lili Aleeva, Carsten Witte, Jan Erik Waider, Flora Borsi, Marta Bevacqua, Polina Washington, Franck Bohbot, Jeff Whitlock.
+- [DeviantArt](https://famousphotographers.biblioverse.org/br/redes/deviantart.html): Primeiros: PorcelainPoet, David Pinzer (Dapicture), BitterBeanJuicer, aleexdee, Alex1magine, artigianodellaluce, blinkfreak182, Ceecore, christineamat, DanOstergren.
+- [VSCO](https://famousphotographers.biblioverse.org/br/redes/vsco.html): Primeiros: Tony Gum, Ta-ku, Adaeze Okaro, Adreinne Waheed, Amalia Vossoughian, Amit Machamasi, Andrés Fernando Allain, Andrew Kung, Daniella Almona, Emmalyn Pure.
+
+## Prêmios
+
+- [Magnum member](https://famousphotographers.biblioverse.org/br/premios/magnum-member.html): 137 nomes. Primeiros: Henri Cartier-Bresson, Robert Capa, Sebastião Salgado, Steve McCurry, Philippe Haslman.
+- [World Press Photo: Sports](https://famousphotographers.biblioverse.org/br/premios/world-press-photo-sports.html): 112 nomes. Primeiros: David Burnett, Jan Grarup, Stanislav Tereba, Vincent Laforet, Gérard Rancinan.
+- [POYi Sports](https://famousphotographers.biblioverse.org/br/premios/poyi-sports.html): 86 nomes. Primeiros: Lynsey Addario, Heinz Kluetmeier, Adam Pretty, Jessica Rinaldi, Benjamin Lowy.
+- [Prix Niépce](https://famousphotographers.biblioverse.org/br/premios/prix-niepce.html): 78 nomes. Primeiros: Robert Doisneau, Jeanloup Sieff, Antoine d'Agata, Elina Brotherus, Jean Dieuzaide.
+- [Prix Nadar](https://famousphotographers.biblioverse.org/br/premios/prix-nadar.html): 70 nomes. Primeiros: Henri Cartier-Bresson, Richard Avedon, Walker Evans, André Kertész, Irving Penn.
+- [Prêmio Marc Ferrez](https://famousphotographers.biblioverse.org/br/premios/premio-marc-ferrez.html): 69 nomes. Primeiros: Ricardo Junqueira, Gui Christ, Pedro David, AC Junior, Adriana Vignoli.
+- [Robert Capa Gold Medal](https://famousphotographers.biblioverse.org/br/premios/robert-capa-gold-medal.html): 65 nomes. Primeiros: Steve McCurry, Eddie Adams, Josef Koudelka, James Nachtwey, W. Eugene Smith.
+- [Ihei Kimura Award](https://famousphotographers.biblioverse.org/br/premios/ihei-kimura-award.html): 62 nomes. Primeiros: Mika Ninagawa, Michio Hoshino, Tomoko Sawada, Rinko Kawauchi, Yurie Nagashima.
+- [World Press Photo of the Year](https://famousphotographers.biblioverse.org/br/premios/world-press-photo-of-the-year.html): 62 nomes. Primeiros: Eddie Adams, James Nachtwey, Tim Hetherington, Malcolm Browne, Evgeniy Maloletka.
+- [W. Eugene Smith Grant](https://famousphotographers.biblioverse.org/br/premios/w-eugene-smith-grant.html): 57 nomes. Primeiros: Sebastião Salgado, James Nachtwey, Graciela Iturbide, Letizia Battaglia, Cristina Garcia Rodero.
+- [Pulitzer Prize for Feature Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-feature-photography.html): 56 nomes. Primeiros: Kevin Carter, Danish Siddiqui, Carol Guzy, Sanna Irshad Mattoo, Carolyn Cole.
+- [Prêmio Esso de Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-esso-de-fotografia.html): 55 nomes. Primeiros: Gil Passarelli, Marcelo Carnaval, Alberto César Araújo, Alberto Ferreira, Alberto Jacob.
+- [Prêmio Vladimir Herzog (Fotografia)](https://famousphotographers.biblioverse.org/br/premios/premio-vladimir-herzog-fotografia.html): 54 nomes. Primeiros: Marcelo Carnaval, Adalberto Marques, Albari Rosa, Alexsander Ferraz, André Lucas Almeida.
+- [Red Bull Illume](https://famousphotographers.biblioverse.org/br/premios/red-bull-illume.html): 53 nomes. Primeiros: Chris Burkard, Stuart Gibson, Adam Kokot, Ale Di Lullo, Alexander Wick.
+- [Hasselblad Award](https://famousphotographers.biblioverse.org/br/premios/hasselblad-award.html): 46 nomes. Primeiros: Ansel Adams, Henri Cartier-Bresson, Sebastião Salgado, Cindy Sherman, Nan Goldin.
+- [Ken Domon Award](https://famousphotographers.biblioverse.org/br/premios/ken-domon-award.html): 45 nomes. Primeiros: Hiroo Kikai, Kazuyoshi Nomachi, Hiromi Nagakura, Ikuo Nakamura, Masatoshi Naitoh.
+- [Leica Oskar Barnack Award](https://famousphotographers.biblioverse.org/br/premios/leica-oskar-barnack-award.html): 45 nomes. Primeiros: Sebastião Salgado, Gianni Berengo Gardin, Eugene Richards, Guy Tillim, Jane Evelyn Atwood.
+- [ICP Infinity Award - Lifetime Achievement](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-lifetime-achievement.html): 42 nomes. Primeiros: Annie Leibovitz, Sebastião Salgado, Shirin Neshat, Gordon Parks, Edwin Land.
+- [Wildlife Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/wildlife-photographer-of-the-year.html): 42 nomes. Primeiros: Paul Nicklen, Frans Lanting, Jim Brandenburg, Bence Máté, Brent Stirton.
+- [ICP Infinity Award - Photojournalism](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-photojournalism.html): 39 nomes. Primeiros: Sebastião Salgado, Zanele Muholi, James Nachtwey, Mary Ellen Mark, Lynsey Addario.
+- [ICP Infinity Award - Art](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-art.html): 38 nomes. Primeiros: David Hockney, Anselm Kiefer, Cindy Sherman, Robert Rauschenberg, Sigmar Polke.
+- [Walkley - Press Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/walkley-press-photographer-of-the-year.html): 36 nomes. Primeiros: Adam Pretty, Jim Fenwick, Mervyn Bishop, Kate Geraghty, Matthew Abbott.
+- [Premio Nacional de Fotografía (España)](https://famousphotographers.biblioverse.org/br/premios/premio-nacional-de-fotografia-espana.html): 34 nomes. Primeiros: Cristina Garcia Rodero, Ouka Lele, Joan Colom, Joan Fontcuberta, Colita.
+- [Visa d'or Feature](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-feature.html): 34 nomes. Primeiros: Sebastião Salgado, Jean-Paul Goude, Eric Valli, Stephanie Sinclair, Chien-Chi Chang.
+- [Deutsche Börse Photography Foundation Prize](https://famousphotographers.biblioverse.org/br/premios/deutsche-borse-photography-foundation-prize.html): 32 nomes. Primeiros: Andreas Gursky, Rineke Dijkstra, Boris Michailov, Robert Adams, Susan Meiselas.
+- [Visa d'or Daily Press](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-daily-press.html): 31 nomes. Primeiros: Mads Nissen, Meeri Koutaniemi, Claus Bjørn Larsen, Cheryl Diaz Meyer, Jan Grarup.
+- [Pulitzer Prize for Breaking News Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-breaking-news-photography.html): 30 nomes. Primeiros: Carol Guzy, Spencer Platt, Alan Diaz, Cheryl Diaz Meyer, Massoud Hossaini.
+- [Pulitzer Prize for Spot News Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-spot-news-photography.html): 30 nomes. Primeiros: Eddie Adams, Horst Faas, Carol Guzy, Jahangir Razmi, Greg Marinovich.
+- [Visa d'or News](https://famousphotographers.biblioverse.org/br/premios/visa-d-or-news.html): 30 nomes. Primeiros: Evgeniy Maloletka, Carol Guzy, Alexandra Boulat, Damon Winter, Luc Delahaye.
+- [Pulitzer Prize for Photography](https://famousphotographers.biblioverse.org/br/premios/pulitzer-prize-for-photography.html): 26 nomes. Primeiros: Joe Rosenthal, Horst Faas, Yasushi Nagao, Kyoichi Sawada, Max Desfor.
+- [Prêmio FCW de Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-fcw-de-fotografia.html): 24 nomes. Primeiros: Cássio Vasconcellos, Luciana Whitaker, Bob Wolfenson, Pedro David, Alexandre Salgado.
+- [Bowness Photography Prize](https://famousphotographers.biblioverse.org/br/premios/bowness-photography-prize.html): 22 nomes. Primeiros: Hoda Afshar, Polixeni Papapetrou, Anne Zahalka, Jacky Redgate, Christian Thompson.
+- [Astronomy Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/astronomy-photographer-of-the-year.html): 21 nomes. Primeiros: Ali Alobaidly, Artem Mironov, Brad Goldpaint, Chuhong Yu, Damian Peach.
+- [AIPS Sport Media Awards](https://famousphotographers.biblioverse.org/br/premios/aips-sport-media-awards.html): 20 nomes. Primeiros: Adam Pretty, Roman Vondrouš, Akram Abdullah, Andrej Isakovic, Andrzej Grygiel.
+- [Lucie Award - Lifetime Achievement](https://famousphotographers.biblioverse.org/br/premios/lucie-award-lifetime-achievement.html): 19 nomes. Primeiros: Henri Cartier-Bresson, Gordon Parks, William Klein, Elliott Erwitt, Ara Güler.
+- [Sony World Photography Awards Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/sony-world-photography-awards-photographer-of-the-year.html): 19 nomes. Primeiros: Edgar Martins, John Moore, Sara Naomi Lewkowicz, Vanessa Winship, Andrea Gjestvang.
+- [Leica Oskar Barnack Newcomer Award](https://famousphotographers.biblioverse.org/br/premios/leica-oskar-barnack-newcomer-award.html): 18 nomes. Primeiros: Nanna Heitmann, Valentin Goppel, Alejandro Cegarra, Andy Spyra, Dominic Nahr.
+- [National Photographic Portrait Prize](https://famousphotographers.biblioverse.org/br/premios/national-photographic-portrait-prize.html): 18 nomes. Primeiros: Hoda Afshar, Jacqueline Mitelman, Wayne Quilliam, Alana Holmberg, Amos Gebhardt.
+- [Landscape Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/landscape-photographer-of-the-year.html): 16 nomes. Primeiros: Andy Farrer, Antony Spencer, Benjamin Graham, Chris Frost, Emmanuel Coupe.
+- [Prêmio Brasil Fotografia](https://famousphotographers.biblioverse.org/br/premios/premio-brasil-fotografia.html): 16 nomes. Primeiros: Evandro Teixeira, Boris Kossoy, Antonio Saggese, Nair Benedicto, Adriano Escanhuela.
+- [Moran Contemporary Photographic Prize](https://famousphotographers.biblioverse.org/br/premios/moran-contemporary-photographic-prize.html): 14 nomes. Primeiros: Dean Sewell, Jack Atley, Ashleigh Bradley, Belinda Mason, Ben Searcy.
+- [International Landscape Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/international-landscape-photographer-of-the-year.html): 13 nomes. Primeiros: Adam Gibbs, Alex Noriega, Andrew Mielzynski, Aytek Çetin, Benjamin Briones Grandi.
+- [Underwater Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/underwater-photographer-of-the-year.html): 12 nomes. Primeiros: Greg Lecoeur, Alex Dawson, Alvaro Herrero, Davide Lopresti, Gabriel Barathieu.
+- [ICP Infinity Award - Cornell Capa Award](https://famousphotographers.biblioverse.org/br/premios/icp-infinity-award-cornell-capa-award.html): 11 nomes. Primeiros: Ai Weiwei, Robert Frank, Josef Koudelka, Marc Riboud, Mary Ellen Mark.
+- [Prix Pictet](https://famousphotographers.biblioverse.org/br/premios/prix-pictet.html): 11 nomes. Primeiros: Sally Mann, Alfredo Jaar, Gauri Gill, Joana Choumali, Nadav Kander.
+- [iPhone Photography Awards Grand Prize](https://famousphotographers.biblioverse.org/br/premios/iphone-photography-awards-grand-prize.html): 11 nomes. Primeiros: Dimpy Bhalotia, Jashim Salam, István Kerekes, Sebastiano Tomada, Antonio Denti.
+- [Architectural Photography Awards](https://famousphotographers.biblioverse.org/br/premios/architectural-photography-awards.html): 10 nomes. Primeiros: Fernando Guerra, Guo Zhe, Hufton+Crow, Ken Schluchtmann, Laurian Ghinitoiu.
+- [Ocean Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/ocean-photographer-of-the-year.html): 7 nomes. Primeiros: Aimee Jan, Ben Thouard, Jialing Cai, Julien Anton, Nadia Aly.
+- [World Sports Photography Awards](https://famousphotographers.biblioverse.org/br/premios/world-sports-photography-awards.html): 7 nomes. Primeiros: David Gray, Edgar Su, Eric T'Kindt, James Gourley, Jerome Brouillet.
+- [POYi International Photographer of the Year](https://famousphotographers.biblioverse.org/br/premios/poyi-international-photographer-of-the-year.html): 6 nomes. Primeiros: Lynsey Addario, Mads Nissen, David Guttenfelder, Salwan Georges, Michael Robinson Chávez.
+
+## Países
+
+- [Estados Unidos](https://famousphotographers.biblioverse.org/br/paises/estados-unidos.html): 5387 nomes. Primeiros: Stanley Kubrick, George Eastman, Man Ray, Ansel Adams, Moby.
+- [Alemanha](https://famousphotographers.biblioverse.org/br/paises/alemanha.html): 3433 nomes. Primeiros: Leni Riefenstahl, Eva Braun, Max Wolf, Anselm Kiefer, Robert Rauschenberg.
+- [França](https://famousphotographers.biblioverse.org/br/paises/franca.html): 2426 nomes. Primeiros: Louis Daguerre, Félix Nadar, Man Ray, Agnès Varda, Henri Cartier-Bresson.
+- [Brasil](https://famousphotographers.biblioverse.org/br/paises/brasil.html): 1881 nomes. Primeiros: Sebastião Salgado, Mário de Andrade, Vilém Flusser, Vik Muniz, Stefan Rosenbauer.
+- [Reino Unido](https://famousphotographers.biblioverse.org/br/paises/reino-unido.html): 1717 nomes. Primeiros: John Herschel, David Hockney, Eadweard Muybridge, Anna Atkins, William Henry Fox Talbot.
+- [Japão](https://famousphotographers.biblioverse.org/br/paises/japao.html): 1481 nomes. Primeiros: Kobo Abe, Araki Nobuyoshi, Hiroshi Sugimoto, Moriyama Daido, Kenji Nagai.
+- [Espanha](https://famousphotographers.biblioverse.org/br/paises/espanha.html): 1289 nomes. Primeiros: Carlos Saura, João, Conde de Montizón, Mariano Fortuny y Madrazo, Francisco Boix, Cristina Garcia Rodero.
+- [Países Baixos](https://famousphotographers.biblioverse.org/br/paises/paises-baixos.html): 1092 nomes. Primeiros: Gus Van Sant, Anton Corbijn, Alexine Tinne, Rineke Dijkstra, Fernando Pereira.
+- [Itália](https://famousphotographers.biblioverse.org/br/paises/italia.html): 1024 nomes. Primeiros: Augusto De Luca, Felice Beato, Tina Modotti, Vittorio Storaro, Oliviero Toscani.
+- [Rússia](https://famousphotographers.biblioverse.org/br/paises/russia.html): 1023 nomes. Primeiros: Serguéi Mijáilovich Prokudin-Gorskii, El Lissitzky, Alexander Rodchenko, Yevgeny Khaldei, Philippe Haslman.
+- [Polônia](https://famousphotographers.biblioverse.org/br/paises/polonia.html): 935 nomes. Primeiros: Ryszard Kapuściński, Kazimierz Nowak, David Seymour, Wilhelm Brasse, Daria Werbowy.
+- [Suécia](https://famousphotographers.biblioverse.org/br/paises/suecia.html): 900 nomes. Primeiros: Sven Hedin, Lennart Nilsson, Linus Sandgren, Victor Hasselblad, Bertha Valerius.
+- [República Tcheca](https://famousphotographers.biblioverse.org/br/paises/republica-tcheca.html): 821 nomes. Primeiros: Josef Koudelka, Emil Orlík, Jan Saudek, Jiří Růžek, Josef Sudek.
+- [Suíça](https://famousphotographers.biblioverse.org/br/paises/suica.html): 735 nomes. Primeiros: Annemarie Schwarzenbach, Robert Frank, Lucia Moholy, Werner Bischof, René Burri.
+- [Canadá](https://famousphotographers.biblioverse.org/br/paises/canada.html): 710 nomes. Primeiros: Yousuf Karsh, Jeff Wall, Daria Werbowy, Zahra Kazemi, Gregory Colbert.
+- [Áustria](https://famousphotographers.biblioverse.org/br/paises/austria.html): 642 nomes. Primeiros: Anselm Kiefer, Alexander Wienerberger, Gottfried Helnwein, Raoul Hausmann, Herbert Bayer.
+- [Finlândia](https://famousphotographers.biblioverse.org/br/paises/finlandia.html): 588 nomes. Primeiros: Eija-Liisa Ahtila, Erik Blomberg, Laura Malmivaara, Arto Saari, Elina Brotherus.
+- [Noruega](https://famousphotographers.biblioverse.org/br/paises/noruega.html): 530 nomes. Primeiros: Marie Hoeg, Anders Beer Wilse, Elisabeth Meyer, Erik Hesselberg, Gustav Borgen.
+- [Austrália](https://famousphotographers.biblioverse.org/br/paises/australia.html): 529 nomes. Primeiros: Helmut Newton, Christopher Doyle, Frank Hurley, Hubert Wilkins, Austin Stevens.
+- [Hungria](https://famousphotographers.biblioverse.org/br/paises/hungria.html): 521 nomes. Primeiros: Robert Capa, László Moholy-Nagy, Péter Nádas, Vilmos Zsigmond, André Kertész.
+- [Índia](https://famousphotographers.biblioverse.org/br/paises/india.html): 466 nomes. Primeiros: Homai Vyarawalla, Danish Siddiqui, Raghu Rai, Goutam Ghose, Dayanita Singh.
+- [Bélgica](https://famousphotographers.biblioverse.org/br/paises/belgica.html): 436 nomes. Primeiros: Agnès Varda, Martine Franck, Samer Abu Daqqa, Harry Gruyaert, Carl de Keyzer.
+- [Israel](https://famousphotographers.biblioverse.org/br/paises/israel.html): 403 nomes. Primeiros: Ephraim Lilien, Dareen Tatour, Bracha Lichtenberg Ettinger, Adi Nes, David Rubinger.
+- [Dinamarca](https://famousphotographers.biblioverse.org/br/paises/dinamarca.html): 376 nomes. Primeiros: Helena Christensen, Jacob Riis, Erling Mandelmann, Manuel Alberto Claro, Peter Lars Elfelt.
+- [Ucrânia](https://famousphotographers.biblioverse.org/br/paises/ucrania.html): 286 nomes. Primeiros: Weegee, Maks Levin, Evgeniy Maloletka, Mstyslav Chernov, Boris Michailov.
+- [Estônia](https://famousphotographers.biblioverse.org/br/paises/estonia.html): 285 nomes. Primeiros: Johannes Pääsuke, Fred Jüssi, Jaan Künnap, Arvo Iho, Alexandre Gronski.
+- [México](https://famousphotographers.biblioverse.org/br/paises/mexico.html): 272 nomes. Primeiros: Emmanuel Lubezki, Tina Modotti, Manuel Alvarez Bravo, Guillermo Navarro, Graciela Iturbide.
+- [Alemanha Oriental](https://famousphotographers.biblioverse.org/br/paises/alemanha-oriental.html): 244 nomes. Primeiros: Christoph Höhne, Richard Peter, Barbara Berthold, Edmund Kesting, Alice Lex-Nerlinger.
+- [Argentina](https://famousphotographers.biblioverse.org/br/paises/argentina.html): 243 nomes. Primeiros: José Cura, Annemarie Heinrich, Grete Stern, Eileen Agar, Sara Facio.
+- [Portugal](https://famousphotographers.biblioverse.org/br/paises/portugal.html): 228 nomes. Primeiros: Fernando Pereira, Helena Almeida, José Manuel Rodrigues, João Silva, Eduardo Gageiro.
+- [Nova Zelândia](https://famousphotographers.biblioverse.org/br/paises/nova-zelandia.html): 223 nomes. Primeiros: Benjamin Mountfort, Anne Geddes, Elizabeth Pulman, Jack Body, Margaret Matilda White.
+- [Irã](https://famousphotographers.biblioverse.org/br/paises/ira.html): 212 nomes. Primeiros: Abbas Kiarostami, Shirin Neshat, Hossein Rajabian, Zahra Kazemi, Reza Deghati.
+- [Colômbia](https://famousphotographers.biblioverse.org/br/paises/colombia.html): 211 nomes. Primeiros: Camilo Luzuriaga, Jesús Abad Colorado, Leo Matiz, Miguel Gómez, Nereo López.
+- [China](https://famousphotographers.biblioverse.org/br/paises/china.html): 210 nomes. Primeiros: Ai Weiwei, Liu Xia, Zhou Chengzhou, Zhensheng Li, Fan Ho.
+- [Turquia](https://famousphotographers.biblioverse.org/br/paises/turquia.html): 207 nomes. Primeiros: Ara Güler, Burhan Dogançay, Ebru Ceylan, Naciye Suman, İsmail Cem İpekçi.
+- [República Socialista Federativa da Iugoslávia](https://famousphotographers.biblioverse.org/br/paises/republica-socialista-federativa-da-iugoslavia.html): 174 nomes. Primeiros: Žorž Skrigin, Toso Dabac, Rizo Šurla, Tomaž Planina, Marija Braut.
+- [Lituânia](https://famousphotographers.biblioverse.org/br/paises/lituania.html): 155 nomes. Primeiros: Alter Kacyzne, Izis, Antanas Sutkus, M. Vorobeichic, George Kadish.
+- [África do Sul](https://famousphotographers.biblioverse.org/br/paises/africa-do-sul.html): 152 nomes. Primeiros: Kevin Carter, Zanele Muholi, Austin Stevens, Peter Magubane, David Goldblatt.
+- [Chile](https://famousphotographers.biblioverse.org/br/paises/chile.html): 149 nomes. Primeiros: Dennis Oppenheim, Claudio Miranda, Alfredo Jaar, Manuel Alberto Claro, Silvio Caiozzi.
+- [Eslovênia](https://famousphotographers.biblioverse.org/br/paises/eslovenia.html): 148 nomes. Primeiros: Tomaž Planina, Avgust Berthold, Eugen Bavčar, Matevž Lenarčič, Zora Plešnar.
+- [Grécia](https://famousphotographers.biblioverse.org/br/paises/grecia.html): 133 nomes. Primeiros: Yannis Behrakis, Nelly's Sougioutzoglou-Seraidarē, Dimitri Papadimos, Leonidas Papazoglou, Nikos Economopoulos.
+- [Romênia](https://famousphotographers.biblioverse.org/br/paises/romenia.html): 127 nomes. Primeiros: Constantin Brâncuși, Brassaï, Attila Bartis, Irina Ionesco, Eli Lotar.
+- [Os Reinos e Terras Representados no Conselho Imperial](https://famousphotographers.biblioverse.org/br/paises/os-reinos-e-terras-representados-no-conselho-imperial.html): 119 nomes. Primeiros: Emil Orlík, Dora Kallmus, Johann Schwarzer, Rudolf Koppitz, Ferdinand Schmutzer.
+- [Egito](https://famousphotographers.biblioverse.org/br/paises/egito.html): 116 nomes. Primeiros: Lara Baladi, Armand, Mahmoud Abou Zeid, Van Leo, Youssef Nabil.
+- [Taiwan](https://famousphotographers.biblioverse.org/br/paises/taiwan.html): 95 nomes. Primeiros: Mark Lee Ping Bin, Chi Po-lin, Chien-Chi Chang, Fu Bingchang, Lang Jingshan.
+- [Bulgária](https://famousphotographers.biblioverse.org/br/paises/bulgaria.html): 94 nomes. Primeiros: Georgi Danchov, Aleksandar Vladikov, Anastas Karastoyanov, Boncho Karastoyanov, Dimitar Karastoyanov.
+- [Nigéria](https://famousphotographers.biblioverse.org/br/paises/nigeria.html): 89 nomes. Primeiros: Teju Cole, Yinka Shonibare, Toni Tones, Aisha Augie-Kuta, Lola Akinmade Åkerström.
+- [Áustria-Hungria](https://famousphotographers.biblioverse.org/br/paises/austria-hungria.html): 85 nomes. Primeiros: Sophia Jablonska, Toyen, Lucia Moholy, Franz Antoine, Theodor Scheimpflug.
+- [Eslováquia](https://famousphotographers.biblioverse.org/br/paises/eslovaquia.html): 83 nomes. Primeiros: Dušan Hanák, Zuzana Šulajová, Irena Blühova, Pavol Demeš, Dezo Hoffmann.
+- [Reino da Iugoslávia](https://famousphotographers.biblioverse.org/br/paises/reino-da-iugoslavia.html): 76 nomes. Primeiros: Žorž Skrigin, Toso Dabac, Tomaž Planina, Marija Braut, Milton Manaki.
+- [Vietnã](https://famousphotographers.biblioverse.org/br/paises/vietna.html): 76 nomes. Primeiros: Nick Ut, Henri Huet, An-My Lê, Dinh Q. Lê, Linh Dinh.
+- [Luxemburgo](https://famousphotographers.biblioverse.org/br/paises/luxemburgo.html): 72 nomes. Primeiros: Edward Steichen, François Besch, Su-Mei Tse, Batty Fischer, Michel Médinger.
+- [Venezuela](https://famousphotographers.biblioverse.org/br/paises/venezuela.html): 70 nomes. Primeiros: Thea Segall, Héctor Rondón Lovera, Ronaldo Schemidt, Antonio Briceño, Manuel Trujillo Durán.
+- [Coreia do Sul](https://famousphotographers.biblioverse.org/br/paises/coreia-do-sul.html): 69 nomes. Primeiros: Nikki S. Lee, Bae Bien-U, Atta Kim, Ina Jang, Kim Jung-man.
+- [Estado da Palestina](https://famousphotographers.biblioverse.org/br/paises/estado-da-palestina.html): 66 nomes. Primeiros: Karimeh Abbud, Fatima Hassouna, Motaz Azaiza, Samer Abu Daqqa, Ahlam Shibli.
+- [Indonésia](https://famousphotographers.biblioverse.org/br/paises/indonesia.html): 61 nomes. Primeiros: Fiona Tan, Thilly Weissenborn, Kassian Cephas, Frans Mendur, Marina Joesoef.
+- [Bielorrússia](https://famousphotographers.biblioverse.org/br/paises/bielorrussia.html): 59 nomes. Primeiros: Jan Bułhak, Sergey Voychenko, Uladzimir Parfianok, Dzanis Ramanuk, Tatsiana Tsyhanova.
+- [Peru](https://famousphotographers.biblioverse.org/br/paises/peru.html): 59 nomes. Primeiros: Mario Testino, Martín Chambi, Daphne Dougall de Zileri, Mariano Vivanco, Peter Frost.
+- [Irlanda](https://famousphotographers.biblioverse.org/br/paises/irlanda.html): 59 nomes. Primeiros: Rhiannon Adam, Robert French, Hope MacDougall, John W. Bald, Andrew Jones.
+- [Reino da Prússia](https://famousphotographers.biblioverse.org/br/paises/reino-da-prussia.html): 56 nomes. Primeiros: Ottomar Anschütz, Bertha Wehnert-Beckmann, Giorgio Sommer, Adolf Miethe, Arnold Genthe.
+- [Armênia](https://famousphotographers.biblioverse.org/br/paises/armenia.html): 55 nomes. Primeiros: Yousuf Karsh, Anush Babajanyan, Malak Karsh, Samvel Sevada, G. Lékégian.
+- [Império Otomano](https://famousphotographers.biblioverse.org/br/paises/imperio-otomano.html): 55 nomes. Primeiros: Karimeh Abbud, Kol Idromeno, Naciye Suman, Maryam Şahinyan, Bajazid Doda.
+- [Sérvia](https://famousphotographers.biblioverse.org/br/paises/servia.html): 55 nomes. Primeiros: Anastas Jovanović, Refik Veseli, Stevan Kragujević, Milorad Krstić, Goran Tomasevic.
+- [Bangladesh](https://famousphotographers.biblioverse.org/br/paises/bangladesh.html): 53 nomes. Primeiros: Taslima Akhter, Sayeeda Khanam, Shahidul Alam, Anwar Hossain, Nasir Ali Mamun.
+- [Letônia](https://famousphotographers.biblioverse.org/br/paises/letonia.html): 52 nomes. Primeiros: Philippe Haslman, Gustav Klutsis, Roman Vishniac, Inta Ruka, Gunārs Binde.
+- [Reino dos Sérvios, Croatas e Eslovenos](https://famousphotographers.biblioverse.org/br/paises/reino-dos-servios-croatas-e-eslovenos.html): 48 nomes. Primeiros: Žorž Skrigin, Avgust Berthold, Zora Plešnar, Fran Krasovec, Fran Vesel.
+- [Cuba](https://famousphotographers.biblioverse.org/br/paises/cuba.html): 45 nomes. Primeiros: Alberto Korda, Pablo Audouard, Herman Puig, Luis Korda, Marta María Pérez Bravo.
+- [Líbano](https://famousphotographers.biblioverse.org/br/paises/libano.html): 45 nomes. Primeiros: Issam Abdallah, Lara Baladi, Walid Ra'ad, Akram Zaatari, Christina Assi.
+- [Croácia](https://famousphotographers.biblioverse.org/br/paises/croacia.html): 44 nomes. Primeiros: Toso Dabac, Viktor Đerek, Gordan Lederer, Marija Braut, Pavo Urban.
+- [Tailândia](https://famousphotographers.biblioverse.org/br/paises/tailandia.html): 44 nomes. Primeiros: Haruehun Airry, Masato Seto, Francis Chit, Surat ʻŌsathānukhro̜, ヤンヨン・オーラーラチン.
+- [Emirados Árabes Unidos](https://famousphotographers.biblioverse.org/br/paises/emirados-arabes-unidos.html): 44 nomes. Primeiros: Farah Al Qasimi, Manal bin Amr, Mattar Bin Lahej, Nawaf Al-Janahi, Fatma Abdullah.
+- [Filipinas](https://famousphotographers.biblioverse.org/br/paises/filipinas.html): 43 nomes. Primeiros: Xyza Cruz Bacani, Cheryl Diaz Meyer, Kublai Millan, Shaira Luna, Eduardo Masferré.
+- [Singapura](https://famousphotographers.biblioverse.org/br/paises/singapura.html): 41 nomes. Primeiros: Loke Wan Tho, Yosuke Yamahata, Leslie Kee, Charles Chellapah, John Clang.
+- [Uruguai](https://famousphotographers.biblioverse.org/br/paises/uruguai.html): 41 nomes. Primeiros: César Charlone, Mario Levrero, Joseph Jacinto Mora, Jeanne Mandello, Gladys Parentelli.
+- [Islândia](https://famousphotographers.biblioverse.org/br/paises/islandia.html): 37 nomes. Primeiros: Nicoline Weywadt, Rebekka Guðleifsdóttir, Hansína Regína Björnsdóttir, Inga Lísa Middleton, María Guðmundsdóttir.
+- [Paquistão](https://famousphotographers.biblioverse.org/br/paises/paquistao.html): 33 nomes. Primeiros: Sayeeda Khanam, Shahidul Alam, Anwar Hossain, Nasir Ali Mamun, Adrees Latif.
+- [Quênia](https://famousphotographers.biblioverse.org/br/paises/quenia.html): 32 nomes. Primeiros: Mohamed Amin, Nana Gichuru, Barbara Minishi, Jim Chuchu, Mirella Ricciardi.
+- [Albânia](https://famousphotographers.biblioverse.org/br/paises/albania.html): 31 nomes. Primeiros: Kol Idromeno, Ornela Vorpsi, Bajazid Doda, Gjon Mili, Refik Veseli.
+- [Raj Britânico](https://famousphotographers.biblioverse.org/br/paises/raj-britanico.html): 31 nomes. Primeiros: Homai Vyarawalla, Raghu Rai, Deen Dayal, Nemai Ghosh, Sayeeda Khanam.
+- [Geórgia](https://famousphotographers.biblioverse.org/br/paises/georgia.html): 31 nomes. Primeiros: Aleksandr Roinašvili, Dimitri Ermakov, Irakly Shanidze, Nino Jorjadze, Archil Kikodze.
+- [Gana](https://famousphotographers.biblioverse.org/br/paises/gana.html): 30 nomes. Primeiros: Felicia Abban, Josephine Kuuire, James Barnor, Philip Kwame Apagya, Prince Gyasi.
+- [Malásia](https://famousphotographers.biblioverse.org/br/paises/malasia.html): 29 nomes. Primeiros: Kid Chan, Loke Wan Tho, Gladys Chai von der Laage, Zung, Azalia Suhaimi.
+- [Senegal](https://famousphotographers.biblioverse.org/br/paises/senegal.html): 28 nomes. Primeiros: Fatou Kandé Senghor, Omar Victor Diop, Delphine Diallo, Bouna Medoune Seye, Moustapha Ndoye.
+- [Marrocos](https://famousphotographers.biblioverse.org/br/paises/marrocos.html): 27 nomes. Primeiros: Achraf Baznani, Leila Alaoui, Lalla Essaydi, Daoud Aoulad-Syad, Leila Ghandi.
+- [Grão-Ducado da Finlândia](https://famousphotographers.biblioverse.org/br/paises/grao-ducado-da-finlandia.html): 26 nomes. Primeiros: Into Konrad Inha, Karl Emil Ståhlberg, Signe Brander, Daniel Nyblin, Julia Widgrén.
+- [Síria](https://famousphotographers.biblioverse.org/br/paises/siria.html): 26 nomes. Primeiros: Fareed al-Madhhan, Ammar Abd Rabbo, Bahget Iskander, Molhem Barakat, Sima Diab.
+- [Reino de Portugal](https://famousphotographers.biblioverse.org/br/paises/reino-de-portugal.html): 25 nomes. Primeiros: Joshua Benoliel, Carlos Relvas, José Cristiano de Freitas Henriques Júnior, Emílio Biel, Frederick William Flower.
+- [Azerbaijão](https://famousphotographers.biblioverse.org/br/paises/azerbaijao.html): 24 nomes. Primeiros: Rena Effendi, Faiq Rəcəbli, Parviz Guliyev, Rafig Gambarov, Raj Steven.
+- [Domínio da Índia](https://famousphotographers.biblioverse.org/br/paises/dominio-da-india.html): 23 nomes. Primeiros: Homai Vyarawalla, Raghu Rai, Nemai Ghosh, Sunil Janah, B. S. Ranga.
+- [Equador](https://famousphotographers.biblioverse.org/br/paises/equador.html): 23 nomes. Primeiros: Camilo Luzuriaga, Simón Brauer, Hugo Cifuentes, Benjamín Rivadeneira, Bolivar Arellano.
+- [Argélia](https://famousphotographers.biblioverse.org/br/paises/argelia.html): 21 nomes. Primeiros: Zohra Bensemra, Farid Dms Debah, Mohamed Bourouissa, Jean-Pierre Laffont, Mostefa Abderrahmane.
+- [Reino de Württemberg](https://famousphotographers.biblioverse.org/br/paises/reino-de-wurttemberg.html): 21 nomes. Primeiros: Paul Sinner, Arthur von der Trappen, Carl Berthold, Carl Friedrich Baumann, Carl Helvig.
+- [Iraque](https://famousphotographers.biblioverse.org/br/paises/iraque.html): 20 nomes. Primeiros: Namir Noor-Eldeen, Halla Ayla, Kamel al-Chaderchi, Latif al-Ani, Murad al-Daghistani.
+- [Bolívia](https://famousphotographers.biblioverse.org/br/paises/bolivia.html): 19 nomes. Primeiros: Julia Vargas-Weise, Freddy Alborta, Alain Mesili, Carmen Angola, Luigi Domenico Gismondi.
+- [Arábia Saudita](https://famousphotographers.biblioverse.org/br/paises/arabia-saudita.html): 19 nomes. Primeiros: Madeha AlAjroush, Ahmed Mater, Reem Al Faisal, Tasneem Alsultan, محمد بن سليمان اليوسفي.
+- [Costa Rica](https://famousphotographers.biblioverse.org/br/paises/costa-rica.html): 18 nomes. Primeiros: Michelle J. Wong, Jacobo Montvelisky, Julián Monge-Nájera, Karla Solano, Sussy Vargas Alvarado.
+- [Tunísia](https://famousphotographers.biblioverse.org/br/paises/tunisia.html): 17 nomes. Primeiros: Driss Hichem, Mouna Karray, Jellel Gasteli, Fakhri El Ghezal, Béchir Manoubi.
+- [República Democrática do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-democratica-do-congo.html): 16 nomes. Primeiros: Sammy Baloji, Christophe Madihano, Kiripi Katembo, Gosette Lubondo, Jean Depara.
+- [Guatemala](https://famousphotographers.biblioverse.org/br/paises/guatemala.html): 16 nomes. Primeiros: Juan José de Jesús Yas, Luis González Palma, María Cristina Orive, Antonio G. Valdeavellano, Nan Cuz.
+- [Reino da Hungria](https://famousphotographers.biblioverse.org/br/paises/reino-da-hungria.html): 16 nomes. Primeiros: André Kertész, Lucien Aigner, Karol Divald, Wilhelm Willinger, Ferenc Berko.
+- [Mali](https://famousphotographers.biblioverse.org/br/paises/mali.html): 16 nomes. Primeiros: Malick Sidibé, Seydou Keita, Fatoumata Diabaté, Adama Kouyaté, Alioune Ba.
+- [Rússia bolchevique](https://famousphotographers.biblioverse.org/br/paises/russia-bolchevique.html): 16 nomes. Primeiros: Alexander Rodchenko, Dmitri Baltermants, Vsevolod Tarasevich, Emmanuil Evzerikhin, Moisey Nappel'baum.
+- [Hong Kong](https://famousphotographers.biblioverse.org/br/paises/hong-kong.html): 14 nomes. Primeiros: Afong Lai, Lewis Morley, Pakkin Leung, Joyce Lau, Louis Yeung.
+- [Jordânia](https://famousphotographers.biblioverse.org/br/paises/jordania.html): 14 nomes. Primeiros: Elia Kahvedjian, Muhammed Muheisen, Tanya Habjouqa, Ali Zaarur, Hānī Jawharīyah.
+- [Mandato Britânico da Palestina](https://famousphotographers.biblioverse.org/br/paises/mandato-britanico-da-palestina.html): 14 nomes. Primeiros: Karimeh Abbud, Helmar Lerski, Micha Bar-Am, Elia Kahvedjian, Avraham Soskin.
+- [Camarões](https://famousphotographers.biblioverse.org/br/paises/camaroes.html): 13 nomes. Primeiros: Angèle Etoundi Essamba, Osvalde Lewat, Samuel Fosso, Joseph Chila, Samuel Finlak.
+- [Benim](https://famousphotographers.biblioverse.org/br/paises/benim.html): 12 nomes. Primeiros: Leonce Raphael Agbodjelou, Mayeul Akpovi, Fat B, Laeila Adjovi, Chloé Quenum.
+- [Chipre](https://famousphotographers.biblioverse.org/br/paises/chipre.html): 12 nomes. Primeiros: Haris Epaminonda, Ahmet Sevki, Andreas Constantinou, Anikitos Hadjicharalambous, Antigone Solomonidou-Drousiotou.
+- [Irlanda](https://famousphotographers.biblioverse.org/br/paises/irlanda.html): 12 nomes. Primeiros: Rhiannon Adam, Robert French, Hope MacDougall, John W. Bald, Andrew Jones.
+- [Cazaquistão](https://famousphotographers.biblioverse.org/br/paises/cazaquistao.html): 12 nomes. Primeiros: Edige Niyazov, Дендербай Қажығалиұлы Егізов, Iosif Budnevich, Olga Grigoryeva, Almagul Menlibayeva.
+- [Líbia](https://famousphotographers.biblioverse.org/br/paises/libia.html): 12 nomes. Primeiros: Arwa Abouon, Heba Shibani, Abdelqadir Fassouk, Abdurrauf Ben Madi, Fathi Uraybi.
+- [Suriname](https://famousphotographers.biblioverse.org/br/paises/suriname.html): 12 nomes. Primeiros: Augusta Curiel, Gustaaf Martinus Oosterling, Clarisse Heilbron, George Rustwijk, Charles Pickering.
+- [Tajiquistão](https://famousphotographers.biblioverse.org/br/paises/tajiquistao.html): 12 nomes. Primeiros: Zaur Dakhte, Mohyeddin Alempour, Akmal Usmanov, Didor Sadulloev, Fariza Giyosidinova.
+- [Togo](https://famousphotographers.biblioverse.org/br/paises/togo.html): 12 nomes. Primeiros: Mounia Youssef, Cornélius Azaglo Augustt, Delali Ayivi, EL Loko, Alex Agbaglo Acolatse.
+- [Andorra](https://famousphotographers.biblioverse.org/br/paises/andorra.html): 11 nomes. Primeiros: Ana Arce, Jaume Riba Sabaté, Fèlix Peig, Guillem de Plandolit, Joaquim de Riba Camarlot.
+- [Barbados](https://famousphotographers.biblioverse.org/br/paises/barbados.html): 11 nomes. Primeiros: Gordon Brooks, Cecil Marshall, Charles Grant, Cyprian La Touche Jr., Felix Kerr.
+- [Botswana](https://famousphotographers.biblioverse.org/br/paises/botswana.html): 11 nomes. Primeiros: Charles Kakomee-Tjeja, Bashi Kikia, Godfrey Mpuse, Kealeboga Magwaneng, Kitlano Kat Mosigi.
+- [El Salvador](https://famousphotographers.biblioverse.org/br/paises/el-salvador.html): 11 nomes. Primeiros: Muriel Hasbun, Armando Jerry Zelada, Carlos Barrera, Fred Ramos, Iván Castro.
+- [Bahamas](https://famousphotographers.biblioverse.org/br/paises/bahamas.html): 11 nomes. Primeiros: Elena Kalis, André Musgrove, Chappell Whyms Jr., Derek W. Smith, Donald Knowles.
+- [Trindade e Tobago](https://famousphotographers.biblioverse.org/br/paises/trindade-e-tobago.html): 11 nomes. Primeiros: Nadia Huggins, Abigail Hadeed, Colin Williams, Gerard Gaskin, Jeffrey Chock.
+- [Zâmbia](https://famousphotographers.biblioverse.org/br/paises/zambia.html): 11 nomes. Primeiros: Jason J Mulikita, Danny Chiyesu, David Daut Makala, Edith Chiliboy, Geoffrey Phiri.
+- [Barém](https://famousphotographers.biblioverse.org/br/paises/barem.html): 10 nomes. Primeiros: Waheeda Malullah, Abdullah Al Khan, Ali Al-Qamish, Camille Zakharia, Faisal Samra.
+- [Butão](https://famousphotographers.biblioverse.org/br/paises/butao.html): 10 nomes. Primeiros: Pawo Choyning Dorji, Chubzang Tangbi, Karma T. Dorji, Kelly Dorji, Lhari (Karma Tshering Wangchuk).
+- [Fiji](https://famousphotographers.biblioverse.org/br/paises/fiji.html): 10 nomes. Primeiros: Eric Lee-Johnson, Asaeli Lave, Atunaisa Rasea, Isaiah Tagilala, Leon Lord.
+- [Guiana](https://famousphotographers.biblioverse.org/br/paises/guiana.html): 10 nomes. Primeiros: Ingrid Pollard, Kwesi Abbensetts, Nikki Kahn, Bobby Fernandes, Darrin Smith.
+- [Honduras](https://famousphotographers.biblioverse.org/br/paises/honduras.html): 10 nomes. Primeiros: Henry Flores, Francisco Alvarado-Juarez, Mario Ramos, Alex Pérez, Denis Mayorga.
+- [Liechtenstein](https://famousphotographers.biblioverse.org/br/paises/liechtenstein.html): 10 nomes. Primeiros: Anton Frommelt, Eddy Risch, Emanuel Vogt, Fridolin Tschugmell, Jasmin Boss.
+- [Malawi](https://famousphotographers.biblioverse.org/br/paises/malawi.html): 10 nomes. Primeiros: Mungo Murray Chisuse, Tim Davis, Amos Gumulira, Grace Tembo, Hazel Evelyn Gadama.
+- [Maldivas](https://famousphotographers.biblioverse.org/br/paises/maldivas.html): 10 nomes. Primeiros: Ahmed Rishaan, Ahmed Shuau (Obofili), Ali Assadhu, Ali Nishan (Millzero), Ashwa Faheem.
+- [Níger](https://famousphotographers.biblioverse.org/br/paises/niger.html): 10 nomes. Primeiros: Philippe Koudjina, Absatou Amadou Maïga, Apsatou Bagaya, Dourfaye Zourkalleyni, Mariama Djermakoye.
+- [Omã](https://famousphotographers.biblioverse.org/br/paises/oma.html): 10 nomes. Primeiros: Abdulaziz Al Hosni, Ahmed Al-Hosni, Burair Ali Alkishri, Khalid Al Kharusi, Maisa Al Hooti.
+- [Somália](https://famousphotographers.biblioverse.org/br/paises/somalia.html): 10 nomes. Primeiros: Martin Adler, Dan Eldon, Abdi Roble, Abdulkadir Mohamed, Ali Said Hassan.
+- [Tanzânia](https://famousphotographers.biblioverse.org/br/paises/tanzania.html): 10 nomes. Primeiros: Amabilis Batamula, Arif Suleiman Nassor, Ashraki Mussa Machano, Daniel Msirikale, Filbert Minja.
+- [Comores](https://famousphotographers.biblioverse.org/br/paises/comores.html): 9 nomes. Primeiros: Aboudou Jacques, Ali Ahmed Mahamoud, Boina Mafoto, Elamine Housseine, Farouk Djamily.
+- [Haiti](https://famousphotographers.biblioverse.org/br/paises/haiti.html): 9 nomes. Primeiros: Edith Hollant, Perou, Thony Belizaire, Benoit D'Afrique, Dias Thelus Films.
+- [Costa do Marfim](https://famousphotographers.biblioverse.org/br/paises/costa-do-marfim.html): 9 nomes. Primeiros: Joana Choumali, Ananias Leki Dago, Paul Kodjo, Paul Sika, Dorris Haron Kasco.
+- [Jamaica](https://famousphotographers.biblioverse.org/br/paises/jamaica.html): 9 nomes. Primeiros: Renee Cox, Esther Anderson, Jacqueline Bishop, Albert Chong, Ruddy Roye.
+- [Kuwait](https://famousphotographers.biblioverse.org/br/paises/kuwait.html): 9 nomes. Primeiros: Laura Boushnak, Mohammad Murad, Khalil Hamra, Yousef Khanfar, Maha Al-Asaker.
+- [Mônaco](https://famousphotographers.biblioverse.org/br/paises/monaco.html): 9 nomes. Primeiros: Pietro Donzelli, Fernand Paul Detaille, Georges Detaille, Gerald Bruneau, Lionel Kazan.
+- [Moçambique](https://famousphotographers.biblioverse.org/br/paises/mocambique.html): 9 nomes. Primeiros: Ricardo Rangel, Kok Nam, Naita Ussene, Euridice Zaituna Kala, José Cabral.
+- [Ruanda](https://famousphotographers.biblioverse.org/br/paises/ruanda.html): 9 nomes. Primeiros: Marilena Delli, Alice Kayibanda, Cyril Ndengeya, Gadi Habumugisha, Jacques Nkinzingabo.
+- [Serra Leoa](https://famousphotographers.biblioverse.org/br/paises/serra-leoa.html): 9 nomes. Primeiros: Alphonso Lisk-Carew, Francis W. Joaque, John Parkes Decker, Abdul Hamid Kanu, Henry J. Kamara.
+- [Turcomenistão](https://famousphotographers.biblioverse.org/br/paises/turcomenistao.html): 9 nomes. Primeiros: Durdy Bayramov, Soltan Achilova, Iskander Tynyshpaev, Lilia Li-Mi-Yan, Muhammed Amanmamedov.
+- [Afeganistão](https://famousphotographers.biblioverse.org/br/paises/afeganistao.html): 8 nomes. Primeiros: Farzana Wahidy, Massoud Hossaini, Shah Marai, Abdul Saboor, Fatimah Hossaini.
+- [Guiné](https://famousphotographers.biblioverse.org/br/paises/guine.html): 8 nomes. Primeiros: Namsa Leuba, Alun Be, Alhassane Diallo, Cellou Binani Diallo, Facely Oularé.
+- [Malta](https://famousphotographers.biblioverse.org/br/paises/malta.html): 8 nomes. Primeiros: Mikiel Fsadni, Darrin Zammit Lupi, Daniel Cilia, Frans Camilleri, Joseph Smith.
+- [Maurício](https://famousphotographers.biblioverse.org/br/paises/mauricio.html): 8 nomes. Primeiros: Umar Timol, Audrey Albert, Axel Ruhomaully, Brahms Mahadea, Harrikrisna Anenden.
+- [Moldávia](https://famousphotographers.biblioverse.org/br/paises/moldavia.html): 8 nomes. Primeiros: Pavel Braila, Zaharia Cușnir, Alex Litt, Nicolae Pojoga, Octav Esinencu.
+- [Birmânia](https://famousphotographers.biblioverse.org/br/paises/birmania.html): 8 nomes. Primeiros: Hla Myint Swe, Chan Chao, Htein Lin, Yu Yu Myint Than, linnith.
+- [Nepal](https://famousphotographers.biblioverse.org/br/paises/nepal.html): 8 nomes. Primeiros: Prakash Angdembe, Purnima Shrestha, Rohan Thapa, Sajan Lamichhane, Sisan Baniya.
+- [Sudão](https://famousphotographers.biblioverse.org/br/paises/sudao.html): 8 nomes. Primeiros: Leni Riefenstahl, Hamza Yassin, Ala Kheir, Ola Alsheikh, Eythar Gubara.
+- [Uganda](https://famousphotographers.biblioverse.org/br/paises/uganda.html): 8 nomes. Primeiros: Zarina Bhimji, Sarah Waiswa, Catherine Apalat, Joel Okuyo Atiku, Bash Mutumba.
+- [Iêmen](https://famousphotographers.biblioverse.org/br/paises/iemen.html): 8 nomes. Primeiros: Boushra Almutawakel, Patrick Bingham-Hall, Bushra Al Fusail, Alaa Al-Eryani, Jamal al-Sharabi.
+- [Cabo Verde](https://famousphotographers.biblioverse.org/br/paises/cabo-verde.html): 7 nomes. Primeiros: João Cleofas Martins, Sandim Mendes, Ben do Rosário, Bob Lima, César Schofield.
+- [Chade](https://famousphotographers.biblioverse.org/br/paises/chade.html): 7 nomes. Primeiros: Abdoulaye Barry, Naïssem Isabelle Ngardoum, Brahim Mahamat Doungous, Esther Danmadji Nadjita, Marcel Halndibaye.
+- [Etiópia](https://famousphotographers.biblioverse.org/br/paises/etiopia.html): 7 nomes. Primeiros: Aida Muluneh, Maheder Haileselassie, Eyerusalem Jiregna, Michael Tsegaye, Awol Erizku.
+- [Gabão](https://famousphotographers.biblioverse.org/br/paises/gabao.html): 7 nomes. Primeiros: Myriam Mihindou, Bunny Claude Massassa, Désirey Minkoh, Dr Cliff Norton B.A.Hons, François Zima.
+- [Granada](https://famousphotographers.biblioverse.org/br/paises/granada.html): 7 nomes. Primeiros: Arthur Daniel, Dane Isaac, Neilon Ramdeen, Nigel Layne, Raphael Albert.
+- [Lesoto](https://famousphotographers.biblioverse.org/br/paises/lesoto.html): 7 nomes. Primeiros: Koto Bolofo, Hlompho Letsielo, Justice Kalebe, Matlali Matabane, Mohlouoa T. Ramakatane.
+- [Libéria](https://famousphotographers.biblioverse.org/br/paises/liberia.html): 7 nomes. Primeiros: Augustus Washington, Musue Noha Haddad, Gregory H. Stemn, James Kokulo Fasuekoi, Jomah Barleah.
+- [Madagascar](https://famousphotographers.biblioverse.org/br/paises/madagascar.html): 7 nomes. Primeiros: Edwige Razafy, Arilala Ophélia, Felana Rajaonarivelo, Iako Randrianarivelo, Pierrot Men.
+- [Namíbia](https://famousphotographers.biblioverse.org/br/paises/namibia.html): 7 nomes. Primeiros: Helga Kohl, Margaret Courtney-Clarke, Tony Figueira, Amy Schoeman, Andreas Vogt.
+- [Macedônia do Norte](https://famousphotographers.biblioverse.org/br/paises/macedonia-do-norte.html): 7 nomes. Primeiros: Mimoza Veliu, Atanas Talevski, Hristo Bojadžiev, Зденко Петровски, Ognen Teofilovski.
+- [Angola](https://famousphotographers.biblioverse.org/br/paises/angola.html): 6 nomes. Primeiros: Edson Chagas, António Olé, Chilala Moco, José Rodrigues, Indira Mateta.
+- [Bósnia e Herzegovina](https://famousphotographers.biblioverse.org/br/paises/bosnia-e-herzegovina.html): 6 nomes. Primeiros: Sejla Kameric, Aleksandar Ravlić, Alen Hadžiabdić, Jelena Medić, Tarik Samarah.
+- [Burundi](https://famousphotographers.biblioverse.org/br/paises/burundi.html): 6 nomes. Primeiros: Teddy Mazina, Christian Mbanza (Chris Schwagga), Fabrice Mbonankira, Jooris Ndongozi, Nitanga Tchandrou.
+- [Timor-Leste](https://famousphotographers.biblioverse.org/br/paises/timor-leste.html): 6 nomes. Primeiros: Antonio Dasiparu, Jafet Potenzo Lopes, João Paulo Francisco Soares Xime, Jorge de Araújo, Rikii Altamirano.
+- [Essuatíni](https://famousphotographers.biblioverse.org/br/paises/essuatini.html): 6 nomes. Primeiros: Nandipha Mntambo, Melusi Dlamini, Mpho Makhetha, Simenzelweyinkosi Vilane, Sinenkosi Msomi.
+- [Gâmbia](https://famousphotographers.biblioverse.org/br/paises/gambia.html): 6 nomes. Primeiros: Alieu "Lyon" Njie, Basero Njie, Ebrahim Pressbah, Mohammed Bittaye, Papa Njie.
+- [Laos](https://famousphotographers.biblioverse.org/br/paises/laos.html): 6 nomes. Primeiros: Pao Houa Her, Anoukit Kithsavath, Hiên Lâm Duc, Khamla Lao, Souksamlan Laladeth.
+- [Catar](https://famousphotographers.biblioverse.org/br/paises/catar.html): 6 nomes. Primeiros: Khalid al-Misslam, Alexandre Mounayer, Ghassen Oueslati, Hammad Iqbal, Ibrahim Abazid.
+- [San Marino](https://famousphotographers.biblioverse.org/br/paises/san-marino.html): 6 nomes. Primeiros: Alessandro Kraus, Giorgio Zani, Conrad Mularoni, Fabio De Luca, Leonardo Casali.
+- [Uzbequistão](https://famousphotographers.biblioverse.org/br/paises/uzbequistao.html): 6 nomes. Primeiros: Khudaibergen Devanov, Umida Akhmedova, Miron Penson, Rustam Meliev, Shavkat Boltaev.
+- [Vanuatu](https://famousphotographers.biblioverse.org/br/paises/vanuatu.html): 6 nomes. Primeiros: Robert Van Lierop, Georgina Ishmael, Jack Dozaka Natuoivi, Jean Pierre Niptik, Nikki Kuautonga.
+- [Belize](https://famousphotographers.biblioverse.org/br/paises/belize.html): 5 nomes. Primeiros: Richard Holder, Aquila "Quilz Tamay" Flores, Emilio Thomas, Kevin Quischan, Menyelek Marin-Coleman.
+- [Camboja](https://famousphotographers.biblioverse.org/br/paises/camboja.html): 5 nomes. Primeiros: Dith Pran, Vandy Rattana, Molyda Szymusiak, Katerina Shishkina, Vi Peou.
+- [República Dominicana](https://famousphotographers.biblioverse.org/br/paises/republica-dominicana.html): 5 nomes. Primeiros: Franklin Guerrero, Juan José Benzo, Mayra Johnson, Pipe Ruiz Pineda, Will Pérez.
+- [Eritreia](https://famousphotographers.biblioverse.org/br/paises/eritreia.html): 5 nomes. Primeiros: Seyoum Tsehaye, Senayt Samuel, Dawit L. Petros, Malin Fezehai, Sinawi Medine.
+- [Coreia do Norte](https://famousphotographers.biblioverse.org/br/paises/coreia-do-norte.html): 5 nomes. Primeiros: Han Young-soo, Tadao Mitome, Choi Min-shik, Joo Myung-duck, Kim Gwang Song.
+- [Panamá](https://famousphotographers.biblioverse.org/br/paises/panama.html): 5 nomes. Primeiros: José Luis Rodríguez Pittí, Sandra Eleta, Alicia Viteri, Iraida Icaza, Mariana Méndez.
+- [Paraguai](https://famousphotographers.biblioverse.org/br/paises/paraguai.html): 5 nomes. Primeiros: Mayeli Villalba, Bernardo Krasniansky, Diana Mines, Mural, Renata Vargas.
+- [República do Congo](https://famousphotographers.biblioverse.org/br/paises/republica-do-congo.html): 5 nomes. Primeiros: Kiripi Katembo, Maurice Pellosh, Steven Moussala, Baudouin Mouanda, Zed lebon.
+- [São Cristóvão e Névis](https://famousphotographers.biblioverse.org/br/paises/sao-cristovao-e-nevis.html): 5 nomes. Primeiros: Errol Pemberton, Inez Barker, Kacey Jeffers, Sylvester Meade, Tau Battice.
+- [Santa Lúcia](https://famousphotographers.biblioverse.org/br/paises/santa-lucia.html): 5 nomes. Primeiros: Fiona Compton, E. F. Joseph, Chester B. Williams, Jeffrey Gamble, Kirk Elliott.
+- [Seicheles](https://famousphotographers.biblioverse.org/br/paises/seicheles.html): 5 nomes. Primeiros: Laurence Norah, Dillys Pouponeau, Frankie Rignace, Michel Denosse, Yannick Cedras.
+- [Sri Lanka](https://famousphotographers.biblioverse.org/br/paises/sri-lanka.html): 5 nomes. Primeiros: Lionel Wendt, W. L. H. Skeen, Dimitri Crusz, Foto Vibezz, Nimasha Perera.
+- [Burquina Fasso](https://famousphotographers.biblioverse.org/br/paises/burquina-fasso.html): 4 nomes. Primeiros: Sanlé Sory, Saïdou Dicko, Nyaba Léon Ouédraogo, Warren Saré.
+- [Quirguistão](https://famousphotographers.biblioverse.org/br/paises/quirguistao.html): 4 nomes. Primeiros: Elena Skochilo, Кекеева Жаӊылай Сабырбековна, Abdyrashit Satylganov, Janybek Janyzak.
+- [Mauritânia](https://famousphotographers.biblioverse.org/br/paises/mauritania.html): 4 nomes. Primeiros: Béchir Malum, Daouda Corera, Malika Diagana, Sidi Sow.
+- [Mongólia](https://famousphotographers.biblioverse.org/br/paises/mongolia.html): 4 nomes. Primeiros: Tsagaan-Taiji Batzaya, Tuul Morandi, Beku Photographer, Gan-Ulzii Gonchig.
+- [Nicarágua](https://famousphotographers.biblioverse.org/br/paises/nicaragua.html): 4 nomes. Primeiros: Rossana Lacayo, Claudia Gordillo, Margarita Montealegre, Enrique Salvo.
+- [Papua-Nova Guiné](https://famousphotographers.biblioverse.org/br/paises/papua-nova-guine.html): 4 nomes. Primeiros: Gerrit Fokkema, Diana Putiwa-Onno, Laben Sakale John, Paddy Wagi.
+- [Samoa](https://famousphotographers.biblioverse.org/br/paises/samoa.html): 4 nomes. Primeiros: Richard Wentworth, Pati Solomona Tyrell, Tanu Gago, Yuki Kihara.
+- [Sudão do Sul](https://famousphotographers.biblioverse.org/br/paises/sudao-do-sul.html): 4 nomes. Primeiros: Emmanuel Jambo, Achuoth Deng, Peter Louis Gume, Richard Lokiden Wani.
+- [Tonga](https://famousphotographers.biblioverse.org/br/paises/tonga.html): 4 nomes. Primeiros: Sione Monū, August Hettig, Katalina Siasau, Linny Folau.
+- [Antígua e Barbuda](https://famousphotographers.biblioverse.org/br/paises/antigua-e-barbuda.html): 3 nomes. Primeiros: Frank Walter, Egbert Merril Thwaites, Samuel Josiah James.
+- [Montenegro](https://famousphotographers.biblioverse.org/br/paises/montenegro.html): 3 nomes. Primeiros: Elena Loukinitchna Mrozovskaia, Bato Gjokaj, Dmitry Shu.
+- [Palau](https://famousphotographers.biblioverse.org/br/paises/palau.html): 3 nomes. Primeiros: Chance Douglas, Lang Kanai, Oby Roland.
+- [Ilhas Salomão](https://famousphotographers.biblioverse.org/br/paises/ilhas-salomao.html): 3 nomes. Primeiros: Jeremy Gwao, Michael Wasi, Riley Joe.
+- [Zimbábue](https://famousphotographers.biblioverse.org/br/paises/zimbabue.html): 3 nomes. Primeiros: Anne Zanele Mutema, Calvin Dondo, Luis Basto.
+- [Brunei](https://famousphotographers.biblioverse.org/br/paises/brunei.html): 2 nomes. Primeiros: Mohamad Haranadi Buntar, Sulaiman Md Salleh.
+- [Djibuti](https://famousphotographers.biblioverse.org/br/paises/djibuti.html): 2 nomes. Primeiros: Gouled Abdishakour Ahmed, Houssein Isman Hersi.
+- [Dominica](https://famousphotographers.biblioverse.org/br/paises/dominica.html): 2 nomes. Primeiros: Marica Honychurch, Yuri Jones.
+- [Guiné Equatorial](https://famousphotographers.biblioverse.org/br/paises/guine-equatorial.html): 2 nomes. Primeiros: Arturo Bibang, Sol Bela.
+- [Guiné-Bissau](https://famousphotographers.biblioverse.org/br/paises/guine-bissau.html): 2 nomes. Primeiros: Abdel Queta Tavares, Samba Baldé.
+- [Ilhas Marshall](https://famousphotographers.biblioverse.org/br/paises/ilhas-marshall.html): 2 nomes. Primeiros: Evangelea Seelye, Floyd Takeuchi.
+- [São Vicente e Granadinas](https://famousphotographers.biblioverse.org/br/paises/sao-vicente-e-granadinas.html): 2 nomes. Primeiros: Nadia Huggins, Kingsley Roberts.
+- [República Centro-Africana](https://famousphotographers.biblioverse.org/br/paises/republica-centro-africana.html): 1 nomes. Primeiros: Pacôme Pabandji.
+- [São Tomé e Príncipe](https://famousphotographers.biblioverse.org/br/paises/sao-tome-e-principe.html): 1 nomes. Primeiros: René Tavares.
+
+- [English version](https://famousphotographers.biblioverse.org/)
