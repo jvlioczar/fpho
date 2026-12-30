@@ -7,7 +7,7 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
 (function () {
   var campo = document.getElementById('hero-busca'), caixa = document.getElementById('hero-resultados');
   if (!campo) return;
-  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[łøđðßıæœþħ]/g, function (c) { return { 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'ß': 'ss', 'ı': 'i', 'æ': 'ae', 'œ': 'oe', 'þ': 'th', 'ħ': 'h' }[c]; }).replace(/[^a-z0-9]+/g, ' ').trim(); }
   function linha(texto, tipo, url) {
     var li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('small');
     a.href = url; a.textContent = texto; s.textContent = tipo; a.appendChild(s); li.appendChild(a); caixa.appendChild(li);
@@ -36,7 +36,7 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
   var busca = document.getElementById('busca'), ordem = document.getElementById('ordem'), ul = document.getElementById('todos');
   if (!busca || !ul) return;
   var itens = Array.prototype.slice.call(ul.children);
-  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[łøđðßıæœþħ]/g, function (c) { return { 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'ß': 'ss', 'ı': 'i', 'æ': 'ae', 'œ': 'oe', 'þ': 'th', 'ħ': 'h' }[c]; }).replace(/[^a-z0-9]+/g, ' ').trim(); }
   busca.addEventListener('input', function () {
     var t = limpa(busca.value), n = 0;
     itens.forEach(function (li) {
@@ -168,7 +168,7 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
   var busca = document.getElementById('busca-f'), ordem = document.getElementById('ordem-f'), ul = document.getElementById('achados'),
       fixo = document.getElementById('ranking-fixo'), vazio = document.getElementById('vazio-f'), mais = document.getElementById('mais-f'),
       pt = document.documentElement.lang === 'pt-BR', achados = [], vistos = 0, pedido = null;
-  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function limpa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[łøđðßıæœþħ]/g, function (c) { return { 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'ß': 'ss', 'ı': 'i', 'æ': 'ae', 'œ': 'oe', 'þ': 'th', 'ħ': 'h' }[c]; }).replace(/[^a-z0-9]+/g, ' ').trim(); }
   function carrega(fim) {
     if (window.TODOS) return fim();
     if (!pedido) { pedido = document.createElement('script'); pedido.src = caixa.dataset.arq; document.body.appendChild(pedido); }
