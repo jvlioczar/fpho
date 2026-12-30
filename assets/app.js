@@ -93,28 +93,71 @@ var PT = document.documentElement.lang.indexOf('pt') === 0;
   ver();
 })();
 
-// listas com mais de 30 nomes: mostra os 30 primeiros, com botão para expandir e recolher
+// listas com mais de 30 nomes: cada "ver mais" acrescenta 100; nas listas divididas em
+// várias páginas, as seguintes são buscadas e entram na mesma lista
 (function () {
+  var LOTE = 100;
   document.querySelectorAll('ol.rank').forEach(function (ol) {
-    var resto = Array.prototype.slice.call(ol.children, 30);
-    if (!resto.length) return;
+    var nav = ol.nextElementSibling;
+    if (!nav || !nav.classList.contains('indice') || !nav.querySelector('[aria-current]')) nav = null;
+    var paginas = [], total = ol.children.length, visiveis = 30, carregando = false;
+    if (nav) {
+      var links = Array.prototype.slice.call(nav.children);
+      var atual = links.indexOf(nav.querySelector('[aria-current]'));
+      paginas = links.slice(atual + 1).map(function (a) { return a.href; });
+      var inicio = parseInt(links[atual].textContent, 10);
+      total = parseInt(links[links.length - 1].textContent.split('–')[1], 10) - inicio + 1;
+      if (atual === 0) nav.style.display = 'none';  // os links continuam no HTML para os buscadores
+    }
+    if (total <= 30) return;
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'ver-mais';
-    function por(aberta) {
-      resto.forEach(function (li) { li.classList.toggle('fora', !aberta); });
-      b.setAttribute('aria-expanded', aberta);
-      b.textContent = aberta ? (PT ? 'Mostrar os 30 primeiros' : 'Show the first 30')
-        : (PT ? 'Ver mais ' + resto.length + (resto.length > 1 ? ' nomes' : ' nome')
-              : 'Show ' + resto.length + (resto.length > 1 ? ' more names' : ' more name'));
+    function pinta() {
+      for (var i = 0; i < ol.children.length; i++) ol.children[i].classList.toggle('fora', i >= visiveis);
+      var resto = total - Math.min(visiveis, total), n = Math.min(LOTE, resto);
+      b.setAttribute('aria-expanded', !resto);
+      b.textContent = !resto ? (PT ? 'Mostrar os 30 primeiros' : 'Show the first 30')
+        : (PT ? 'Ver mais ' + n + (n > 1 ? ' nomes' : ' nome') : 'Show ' + n + (n > 1 ? ' more names' : ' more name'));
+    }
+    function busca(fim) {
+      if (ol.children.length >= Math.min(visiveis, total) || !paginas.length) return fim();
+      fetch(paginas[0]).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) {
+        var doc = new DOMParser().parseFromString(t, 'text/html');
+        Array.prototype.slice.call(doc.querySelector('ol.rank').children).forEach(function (li) {
+          li.classList.add('fora');
+          ol.appendChild(document.importNode(li, true));
+        });
+        var extra = doc.querySelector('details.extra');  // nomes com asterisco, no fim da última página
+        if (extra) b.parentNode.insertBefore(document.importNode(extra, true), b.nextSibling);
+        paginas.shift();
+        busca(fim);
+      }).catch(function () {
+        // sem rede: os links das páginas voltam a aparecer
+        carregando = false;
+        nav.style.display = '';
+        b.textContent = PT ? 'Tentar de novo' : 'Try again';
+        visiveis -= LOTE;
+      });
     }
     b.addEventListener('click', function () {
-      var abrir = b.getAttribute('aria-expanded') !== 'true';
-      por(abrir);
-      if (!abrir) b.scrollIntoView({ block: 'center' });
+      if (carregando) return;
+      if (b.getAttribute('aria-expanded') === 'true') {
+        visiveis = 30;
+        pinta();
+        b.scrollIntoView({ block: 'center' });
+        return;
+      }
+      visiveis += LOTE;
+      carregando = true;
+      b.textContent = PT ? 'Carregando…' : 'Loading…';
+      busca(function () { carregando = false; pinta(); });
     });
-    por(false);
     ol.parentNode.insertBefore(b, ol.nextSibling);
+    pinta();
   });
 })();
 
